@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">From hometown to university</title>
+  <desc id="desc">A road leaves a small Karnataka hometown and winds toward a modern university in Bengaluru.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#83d8ef"/>
+      <stop offset="1" stop-color="#d9f1dc"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#d4ae76"/>
+      <stop offset="1" stop-color="#a9784b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="500" cy="55" r="31" fill="#ffe89a"/>
+  <path d="M22 64c8-16 28-17 40-5 12-7 28 1 31 16H18q0-6 4-11Z" fill="#fffdf6" opacity=".8"/>
+  <path d="M0 192 88 125l66 47 89-79 74 75 82-58 201 104v106H0Z" fill="#9bcf9c"/>
+  <path d="M0 217q112-48 218-8t205-11q86-25 177 9v113H0Z" fill="#65bd62"/>
+  <path d="M0 278q128-12 250 0t350-1v43H0Z" fill="#93613f"/>
+  <path d="M206 320q17-61 87-90 55-24 75-62 13-27 4-69h52q-13 67-44 106-31 38-79 60-48 22-55 55Z" fill="url(#road)"/>
+  <path d="M258 320q13-58 75-88 51-25 75-65 14-24 15-54" fill="none" stroke="#fff1d2" stroke-dasharray="9 12" stroke-linecap="round" stroke-width="4"/>
+  <g stroke="#704b42" stroke-linejoin="round" stroke-width="4">
+    <path d="M30 170h85v65H30Z" fill="#f3c35f"/>
+    <path d="m22 174 51-43 52 43Z" fill="#d96f4b"/>
+    <path d="M62 197h22v38H62Z" fill="#704b42"/>
+    <path d="M38 187h16v16H38Zm54 0h15v16H92Z" fill="#9de0eb" stroke-width="3"/>
+    <path d="M129 187h56v47h-56Z" fill="#e7b66b"/>
+    <path d="m122 190 35-30 37 30Z" fill="#a9543d"/>
+    <path d="M148 207h18v27h-18Z" fill="#704b42"/>
+  </g>
+  <g fill="#4d9b5b" stroke="#704b42" stroke-width="3">
+    <path d="M24 205q-1-26 20-30 20 4 18 30-17 12-38 0Z"/>
+    <path d="M164 174q0-25 20-29 19 5 17 29-19 12-37 0Z"/>
+    <path d="M187 227v-28m-8 9 8-8 9 8" fill="none" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <g stroke="#704b42" stroke-linejoin="round" stroke-width="4">
+    <path d="M411 120h155v102H411Z" fill="#fffdf6"/>
+    <path d="M397 121h183v17H397Z" fill="#278d91"/>
+    <path d="M433 142v66m34-66v66m34-66v66m-82 14h124" fill="none" stroke-width="5"/>
+    <path d="M425 109h125v11H425Z" fill="#f3c35f"/>
+    <path d="M455 91h67v18h-67Z" fill="#e77a52"/>
+    <path d="M464 78h48v13h-48Z" fill="#fffdf6"/>
+  </g>
+  <path d="M425 235v-30m0 0-13 9m13-9 13 9" fill="none" stroke="#704b42" stroke-linecap="round" stroke-width="4"/>
+  <path d="M416 201h80" stroke="#fffdf6" stroke-dasharray="3 7" stroke-linecap="round" stroke-width="3"/>
+  <g transform="translate(254 202)" stroke="#704b42" stroke-linejoin="round" stroke-width="3">
+    <rect x="0" y="0" width="57" height="30" rx="8" fill="#e77a52"/>
+    <path d="M8 3h16v11H8Zm24 0h16v11H32Z" fill="#fff1d2"/>
+    <circle cx="13" cy="31" r="6" fill="#20394c"/><circle cx="45" cy="31" r="6" fill="#20394c"/>
+  </g>
+  <g fill="#fffdf6" stroke="#704b42" stroke-width="3">
+    <path d="M336 171h74v29h-74Z"/>
+    <path d="M336 171h74l-10 10h-74Z" fill="#f5cb6b"/>
+  </g>
+  <g fill="#704b42" font-family="ui-rounded, Arial, sans-serif" font-size="10" font-weight="900" text-anchor="middle">
+    <text x="368" y="190">BENGALURU</text>
+  </g>
+  <circle cx="139" cy="92" r="4" fill="#fffdf6"/><circle cx="175" cy="105" r="3" fill="#fffdf6"/>
+</svg>

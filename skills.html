@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff8e6" />
+  <title>Skills — Vinay Shambuling Bichchali</title>
+  <meta name="description" content="Explore Vinay Shambuling Bichchali's programming, frontend, AI/ML, tools, and engineering skills, with current learning stages and practical uses." />
+  <meta property="og:title" content="Skills — Vinay Shambuling Bichchali" />
+  <meta property="og:description" content="An interactive map of the tools and ideas I use while learning AI Engineering." />
+  <meta property="og:type" content="website" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body class="skills-page">
+  <a class="skip-link" href="#main">Skip to skills</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="nav-brand" href="index.html">Vinay S. Bichchali</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="skills.html" aria-current="page">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="journey.html">Journey</a></li>
+        <li><a href="codeforces.html">Programming</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="theme-switch-item"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span data-theme-label>Dark mode</span></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="inner-page skills-main">
+    <div class="skills-world">
+      <header class="skills-heading reveal">
+        <div>
+          <p class="skills-kicker"><span>02</span> · SKILLS IN PRACTICE</p>
+          <h1>What I actually use — <em>honestly labeled.</em></h1>
+          <p>Tools and ideas I’m learning by making things, testing them, and improving the next version.</p>
+        </div>
+        <svg class="skills-heading-art" viewBox="0 0 220 145" role="img" aria-labelledby="skills-heading-art-title">
+          <title id="skills-heading-art-title">Connected milestones representing skills in practice</title>
+          <path d="M19 110c27 0 27-48 59-48s22 37 52 37 27-55 54-55h19" fill="none" stroke="#23777c" stroke-dasharray="5 8" stroke-linecap="round" stroke-width="4" />
+          <circle cx="19" cy="110" r="10" fill="#f3c35f" stroke="#704b42" stroke-width="3" />
+          <circle cx="78" cy="62" r="10" fill="#77c3bc" stroke="#704b42" stroke-width="3" />
+          <circle cx="130" cy="99" r="10" fill="#d96f4b" stroke="#704b42" stroke-width="3" />
+          <circle cx="184" cy="44" r="17" fill="#eff8d9" stroke="#704b42" stroke-width="3" />
+          <path d="m176 44 6 6 11-13" fill="none" stroke="#23777c" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" />
+          <path d="M8 132h202" stroke="#a8d985" stroke-linecap="round" stroke-width="7" />
+        </svg>
+      </header>
+
+      <section class="skills-universe reveal" aria-labelledby="universe-title">
+        <div class="skills-universe-heading">
+          <div>
+            <p class="skills-kicker">INTERACTIVE SKILL UNIVERSE</p>
+            <h2 id="universe-title">Follow the connections</h2>
+          </div>
+          <p>Choose a node to see where I am with it and how I use it.</p>
+        </div>
+        <div class="skills-map-frame">
+          <svg id="skills-map" role="group" aria-labelledby="skills-map-title" aria-describedby="skills-map-description">
+            <title id="skills-map-title">Interactive map of Vinay's technical skills</title>
+            <desc id="skills-map-description">AI Engineering connects five clusters: Programming, Frontend, AI and Machine Learning, Tools, and Engineering. Select a skill to learn about its current level and practical use.</desc>
+          </svg>
+        </div>
+        <ul class="skills-level-key" aria-label="Skill node color key">
+          <li><span class="level-key-dot level-key-building"></span>Building with it</li>
+          <li><span class="level-key-dot level-key-learning"></span>Actively learning</li>
+          <li><span class="level-key-dot level-key-exploring"></span>Exploring</li>
+          <li><span class="level-key-dot level-key-practicing"></span>Practicing</li>
+        </ul>
+        <div class="skill-detail" id="skill-detail" role="status" aria-live="polite" aria-atomic="true">
+          <span class="skill-detail-mark" aria-hidden="true">◎</span>
+          <div class="skill-detail-copy">
+            <p class="skill-detail-category" id="skill-detail-category">CURRENT FOCUS</p>
+            <h3 id="skill-detail-name">AI Engineering</h3>
+            <p id="skill-detail-description">Choose any node to explore the tools, categories, and learning stages behind my work.</p>
+          </div>
+          <span class="skill-detail-level" id="skill-detail-level">Student practice</span>
+        </div>
+        <p class="skills-note">Levels describe my current stage of practice — not a certification or claim of expertise.</p>
+      </section>
+
+      <section class="skill-category-section" aria-labelledby="skill-categories-title">
+        <div class="skill-category-heading reveal">
+          <div><p class="skills-kicker">THE TOOLKIT</p><h2 id="skill-categories-title">A closer look at each station</h2></div>
+          <p>Every badge opens a short note about current use and learning stage.</p>
+        </div>
+        <div class="skill-categories" id="skill-categories"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-tagline">I DON'T JUST LEARN. I BUILD.</p>
+    <p class="footer-copy">© 2026 Vinay Shambuling Bichchali · Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><span class="back-to-top-arrow">↑</span></button>
+</body>
+</html>

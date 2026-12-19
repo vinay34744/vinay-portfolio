@@ -1,0 +1,93 @@
+Vinay Shambuling Bichchali
+AI Engineering undergraduate · Newton School of Technology · Class of 2030
+Bengaluru, India · from Mundargi/Gadag, Karnataka
+
+ABOUT
+I’m an AI/ML undergraduate who learns by building. My work spans RAG and LLM studies, optical tracking simulations, execution tooling, and mechanical dynamics. I am a student, not a claimed industry expert.
+
+APPROACH
+Build to learn. Simulate before commit. Verify with evidence. Iterate in versions.
+
+SKILLS
+Programming
+- Python: building
+- JavaScript: building
+- HTML/CSS: building
+
+Frontend
+- HTML5 / CSS3: building
+- Vanilla JS: building
+- React + Vite + Tailwind: building
+- Next.js: learning
+- Expo / React Native: learning
+
+AI / ML
+- RAG architecture: exploring
+- LLM orchestration: learning
+- Embeddings / vector search: exploring
+- Model verification: building
+- Local LLMs: exploring
+
+Tools
+- Git / GitHub: building
+- Python venv: building
+- Streamlit: building
+- Vite: building
+- Supabase: exploring
+- Ollama: exploring
+
+Engineering / problem solving
+- Multibody dynamics: building
+- Numerical solvers: building
+- Kinematics / geometry: building
+- Physics animations: building
+- Competitive programming: practicing
+
+PROJECTS
+AstraTrack — AI-driven virtual camera tracking simulation for FSOC terminals
+A pure-TypeScript optical terminal simulation with a detect-predict-track loop, Kalman filter, servo limits, status machine, disturbance injection, and scripted stress test. I built the simulation engine and React/TypeScript UI.
+Tools: React 19, Vite, TypeScript, Canvas 2D, Kalman filter
+Status: Built — personal, hardware-independent simulation. Repository is local/private.
+
+Momentum AI — Execution Over Intention
+A personal execution engine tracking planned, completed, and missed work through a Plan → Execute → Analyze → Adapt loop. I built its engine, state manager, migration logic, timetable, and PWA.
+Tools: HTML5, CSS3, Vanilla JS, LocalStorage, PWA
+Status: Built — actively iterated. Repository link not public.
+
+Suspension Dynamics Simulation — Double-wishbone suspension and spring-linkage simulation
+A simplified simulator with road profiles, numerical dynamics, kinematics, 3D assembly visualization, response plots, and downloadable results. I built the simulation stack and Streamlit dashboard.
+Tools: Python, NumPy, SciPy, Plotly, PyVista, Streamlit
+Status: Built — working dashboard. Repository link not public.
+
+OpenVerifiableLLM — Independent model-release verification
+An AOSSIE project exploring independently checkable model releases through replay, artifact verification, and public trust gates. I am building the replay engine and artifact verifier.
+Tools: Artifact verification, Two-phase replay, RunPod
+Status: In development — public trust gates pending.
+
+AI PDF Chatbot — LangChain + LangGraph + Supabase vector search
+A RAG study covering PDF ingestion, chunking, embeddings, retrieval, and grounded LLM answers. I studied and reproduced the RAG architecture.
+Tools: LangChain, LangGraph, Supabase, Embeddings
+Status: Study build — not actively maintained.
+
+EXPERIMENTS & CONCEPTS
+Life Simulator: Expo/React Native mobile experiment — starter scaffold. Early stage.
+Vrudhashrama Trust: Elder-care concept — idea stage.
+Mini Google 1998: Early-web search recreation — learning exercise.
+Physics & Python: Small physics and animation mini-experiments.
+
+EDUCATION & JOURNEY
+- 2026 — Enrolled in B.Tech AI Engineering at Newton School of Technology (S-VYASA Deemed University).
+- From Mundargi/Gadag, Karnataka; studying and building in Bengaluru.
+Ongoing practice: competitive programming, frontend projects, Python dynamics, and local LLM experiments.
+
+Aspirations, not achievements: ICPC medal, open-source contributions, master's abroad, stronger AI/ML engineering capability by 2030, and financial independence.
+
+CONTACT
+Email: vinaybichali997@gmail.com
+GitHub: https://github.com/vinay34744
+X / Twitter: https://x.com/BichaliVin47775
+Instagram: https://www.instagram.com/vinay_bichchali/
+YouTube: https://www.youtube.com/channel/UCt3blsUE2zEsXcUSb6umdjg
+LinkedIn: https://www.linkedin.com/in/vinay-bichali-1550ba275
+Codeforces: https://codeforces.com/profile/Vinay2120
+CodeChef: https://www.codechef.com/users/vinay_elk_53

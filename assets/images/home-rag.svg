@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 420" role="img" aria-labelledby="title desc">
+  <title id="title">AI PDF Chatbot research library</title>
+  <desc id="desc">A friendly library shows documents moving through retrieval toward an AI answer.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff0cf"/><stop offset="1" stop-color="#e2bb79"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#e6f4df"/><stop offset="1" stop-color="#b1d5bb"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#425766" flood-opacity=".22"/></filter>
+  </defs>
+  <ellipse cx="130" cy="397" rx="112" ry="15" fill="#52766e" opacity=".22"/>
+  <path d="M29 365q101-23 202 0v32H29Z" fill="#739e71"/>
+  <path d="M42 356V187q0-12 12-12h152q12 0 12 12v169Z" fill="url(#wall)" stroke="#745c53" stroke-width="7" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M32 190 130 99l98 91Z" fill="#4a8f92" stroke="#745c53" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M63 226h134v111H63z" fill="url(#glass)" stroke="#5b6d74" stroke-width="6"/>
+  <path d="M78 260h30v60H78z" fill="#f5d276" stroke="#795f4d" stroke-width="4"/>
+  <path d="M83 270h20m-20 9h20m-20 9h20m-20 9h20m-20 9h20" stroke="#fff8e7" stroke-width="3"/>
+  <path d="M115 251h26v69h-26z" fill="#e58161" stroke="#795f4d" stroke-width="4"/>
+  <path d="M120 262h16m-16 9h16m-16 9h16m-16 9h16m-16 9h16" stroke="#fff3cf" stroke-width="3"/>
+  <path d="M149 260h31v60h-31z" fill="#8d7caf" stroke="#795f4d" stroke-width="4"/>
+  <path d="M154 271h21m-21 9h21m-21 9h21m-21 9h21" stroke="#f7efd6" stroke-width="3"/>
+  <path d="M65 232h130" stroke="#6b5b4e" stroke-width="7"/>
+  <path d="M103 356v-14h54v14" fill="#bd8359" stroke="#745c53" stroke-width="5"/>
+  <path d="M130 140c-17 0-28 12-28 28 0 10 5 17 12 23v12h32v-12c7-6 12-13 12-23 0-16-11-28-28-28Z" fill="#fff4d2" stroke="#5e7077" stroke-width="5"/>
+  <path d="M118 177h24m-20 11h16" stroke="#5e7077" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="118" cy="165" r="3" fill="#e57e5b"/><circle cx="142" cy="165" r="3" fill="#e57e5b"/>
+  <path d="M74 210q24-18 48-1m16 0q25-18 48 1" fill="none" stroke="#e18c5a" stroke-width="4" stroke-dasharray="5 6"/>
+  <path d="M42 378q-15-24 0-45 15 21 0 45m-11-23-13-12m24 12 13-13M218 378q-15-24 0-45 15 21 0 45m-11-23-13-12m24 12 13-13" fill="none" stroke="#438d67" stroke-width="6" stroke-linecap="round"/>
+  <path d="M47 206h13m140 0h13" stroke="#f3c76f" stroke-width="6" stroke-linecap="round"/>
+</svg>

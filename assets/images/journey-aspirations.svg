@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">Road toward future goals</title>
+  <desc id="desc">An open road winds toward distant mountains and a bright future city, representing ambitions still ahead.</desc>
+  <defs>
+    <linearGradient id="horizon" x2="0" y2="1">
+      <stop stop-color="#83d9ef"/>
+      <stop offset=".68" stop-color="#c5ebdf"/>
+      <stop offset="1" stop-color="#f8e7bf"/>
+    </linearGradient>
+    <linearGradient id="trail" x2="0" y2="1">
+      <stop stop-color="#d2ad75"/>
+      <stop offset="1" stop-color="#a67347"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#horizon)"/>
+  <circle cx="468" cy="62" r="39" fill="#ffe89a"/>
+  <path d="m0 208 95-95 54 48 94-112 90 107 77-75 95 93 95-73v119H0Z" fill="#9bcf9c"/>
+  <path d="m184 146 59-97 42 57 28-27 68 82-46-17-40 20-47-21-35 16Z" fill="#fffdf6" opacity=".9"/>
+  <path d="M0 218q112-47 222-7t202-7q94-35 176 9v107H0Z" fill="#65bd62"/>
+  <g stroke="#704b42" stroke-linejoin="round" stroke-width="3">
+    <path d="M368 153h35V99h-35Zm43 0h31V78h-31Zm39 0h40V112h-40Zm47 0h27V91h-27Z" fill="#278d91"/>
+    <path d="M374 110h7m-7 14h7m38-32h7m-7 16h7m31 15h8m-8 14h8m38-37h7m-7 15h7" stroke="#fff1d2" stroke-linecap="round" stroke-width="4"/>
+    <path d="M362 155h165" stroke-width="5"/>
+  </g>
+  <path d="M0 320q91-89 208-147 69-34 124-37 83 4 154 67 58 51 114 117Z" fill="url(#trail)"/>
+  <path d="M300 320q20-77 48-121 20-32 40-48" fill="none" stroke="#fff1d2" stroke-dasharray="10 13" stroke-linecap="round" stroke-width="5"/>
+  <path d="M35 221q26-21 50-2m-43 18q24-18 46-2m432-17q25-24 50-7" fill="none" stroke="#4d9b5b" stroke-linecap="round" stroke-width="6"/>
+  <g transform="translate(53 117)" stroke="#704b42" stroke-linejoin="round" stroke-width="4">
+    <path d="M0 34h73v47H0Z" fill="#fffdf6"/>
+    <path d="M11 46h51m-51 12h37" stroke="#d8c8a9" stroke-linecap="round" stroke-width="4"/>
+    <path d="m26 34 8-14 8 14" fill="#e77a52"/>
+    <path d="M36 20V4m0 0 13 7-13 7" fill="#f5cb6b"/>
+  </g>
+  <g transform="translate(160 172)" stroke="#704b42" stroke-linejoin="round" stroke-width="4">
+    <path d="M0 45h65V4H0Z" fill="#fffdf6"/>
+    <path d="M12 29h41m-41 10h29" stroke="#d8c8a9" stroke-linecap="round" stroke-width="4"/>
+    <path d="M32 4V0" stroke-linecap="round"/>
+    <path d="M32 1 46 8 32 15" fill="#278d91"/>
+  </g>
+  <path d="M286 171v-38m0 0-12 9m12-9 12 9" fill="none" stroke="#704b42" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M274 131h24l-12-18Z" fill="#f3c35f" stroke="#704b42" stroke-linejoin="round" stroke-width="3"/>
+  <circle cx="124" cy="84" r="4" fill="#fffdf6"/><circle cx="329" cy="78" r="4" fill="#fffdf6"/>
+</svg>

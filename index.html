@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#72dcf3" />
+  <title>Vinay Shambuling Bichchali — AI Engineering Portfolio</title>
+  <meta name="description" content="An illustrated portfolio adventure through Vinay Shambuling Bichchali's AI engineering studies, skills, projects, and contact details." />
+  <meta property="og:title" content="Vinay Shambuling Bichchali — AI Engineering Portfolio" />
+  <meta property="og:description" content="I don't just learn. I build. Explore an illustrated journey through my projects and learning." />
+  <meta property="og:type" content="website" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/adventure.css" />
+  <link rel="stylesheet" href="css/theme.css" />
+  <script src="js/adventure.js" defer></script>
+</head>
+<body class="adventure-page">
+  <a class="skip-link" href="#main">Skip to interactive portfolio</a>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="nav-brand" href="#top">Vinay S. Bichchali</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="journey.html">Journey</a></li>
+        <li><a href="codeforces.html">Programming</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="theme-switch-item"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span data-theme-label>Dark mode</span></button></li>
+      </ul>
+      <a class="read-toggle" href="resume.html">Read resume</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="adventure" aria-label="Interactive portfolio journey">
+      <div class="journey-track" id="journey-track">
+        <div class="world-stage" id="world-stage">
+          <svg class="world-art" id="world-art" viewBox="0 0 1600 900" preserveAspectRatio="none" role="img" aria-labelledby="world-title world-description">
+            <title id="world-title">A four-part illustrated portfolio world</title>
+            <desc id="world-description">A layered landscape leads into an underwater skills scene, a detailed city of project landmarks, and a hilltop contact finale. Scroll or use the controls to travel.</desc>
+            <defs>
+              <linearGradient id="intro-sky-gradient" x2="0" y2="1"><stop id="intro-sky-top" stop-color="#77def4"/><stop offset=".62" stop-color="#a8e8ec"/><stop id="intro-sky-horizon" offset="1" stop-color="#e4f1d0"/></linearGradient>
+              <linearGradient id="water" x2="0" y2="1"><stop stop-color="#38b9c9"/><stop offset=".5" stop-color="#1689a3"/><stop offset="1" stop-color="#075875"/></linearGradient>
+              <linearGradient id="soil" x2="0" y2="1"><stop id="soil-top" stop-color="#a95e3e"/><stop id="soil-bottom" offset="1" stop-color="#75452f"/></linearGradient>
+              <linearGradient id="city-sky" x2="0" y2="1"><stop stop-color="#b6dce0"/><stop offset=".56" stop-color="#f8d5a1"/><stop offset="1" stop-color="#f5c58b"/></linearGradient>
+              <linearGradient id="sunset" x2="0" y2="1"><stop stop-color="#74d8f1"/><stop offset="1" stop-color="#f8d5a1"/></linearGradient>
+              <radialGradient id="sun-glow"><stop stop-color="#fff5c3" stop-opacity=".85"/><stop offset="1" stop-color="#fff5c3" stop-opacity="0"/></radialGradient>
+            </defs>
+            <g id="world-layers">
+              <rect id="sky-intro" x="0" y="0" width="1400" height="900" fill="url(#intro-sky-gradient)"/>
+              <rect x="1400" y="0" width="1400" height="900" fill="url(#water)"/>
+              <rect x="2800" y="0" width="1400" height="900" fill="url(#city-sky)"/>
+              <rect x="4200" y="0" width="1400" height="900" fill="url(#sunset)"/>
+
+              <g class="parallax-far" data-parallax=".14" fill="#c6e7ad">
+                <path d="M0 535 Q170 370 360 505 T760 475 T1120 465 T1400 510 V750 H0Z"/>
+                <path d="M4200 575 Q4390 405 4615 555 T5050 470 T5600 505 V800 H4200Z"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".18" fill="#a6cbd0" opacity=".58">
+                <path d="M2800 600V450l72-42 68 42v150Zm130 0V390l85-54 88 54v210Zm193 0V470l52-34 51 34v130Zm132 0V355l95-60 98 60v245Zm215 0V425l77-49 74 49v175Zm191 0V460l57-36 59 36v140Zm160 0V390l82-52 82 52v210Z"/>
+                <path d="M4200 600V430l75-46 78 46v170Zm195 0V370l96-58 94 58v230Zm220 0V445l61-38 62 38v155Zm170 0V350l90-55 92 55v250Zm210 0V410l76-47 75 47v190Zm180 0V375l88-55 90 55v225Z"/>
+              </g>
+              <g class="cloud-layer" fill="#fffdf3" opacity=".82">
+                <path d="M215 245c12-37 67-42 85-7 32-8 56 19 43 47H192c-22-19-7-43 23-40Z"/>
+                <path d="M690 330c13-34 63-35 77-4 27-7 47 15 37 39H670c-16-16-5-35 20-35Z"/>
+                <path d="M1050 205c12-32 58-35 74-5 25-7 46 14 35 38h-123c-20-15-9-33 14-33Z"/>
+              </g>
+              <g class="cloud-layer cloud-layer-late" fill="#fff9e8" opacity=".45">
+                <path d="M1510 360c12-34 61-36 76-5 27-7 47 15 37 40h-125c-17-16-6-35 12-35Z"/>
+                <path d="M2280 300c12-34 62-35 76-4 28-7 49 15 38 40h-129c-15-16-5-36 15-36Z"/>
+              </g>
+              <circle cx="1190" cy="145" r="115" fill="url(#sun-glow)"/>
+              <circle cx="1190" cy="145" r="58" fill="#fff1a7"/>
+              <g class="parallax-layer" data-parallax=".24" fill="#718f9c" opacity=".32">
+                <path d="M2820 580V520h35v-80h48v80h28v-125h55v125h31v-68h50v68h38v-150h70v150h44v-90h52v90h44v-130h61v130h40v-72h49v72h44v-155h68v155h47v-94h54v94h42v-120h77v120h40v-66h59v66h45v-140h70v140h45v-85h58v85Z"/>
+                <path d="M4220 590V505h50v-96h68v96h43v-135h65v135h37v-79h64v79h49v-120h80v120h43v-72h62v72h42v-160h72v160h42v-97h62v97h39v-123h80v123h42v-75h58v75h39v-135h67v135h48v-83h61v83Z"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".3" fill="#f3e3bb" opacity=".3">
+                <path d="M2850 545h14v22h-14zm42-32h14v22h-14zm91-19h14v22h-14zm155-7h14v22h-14zm119-43h14v22h-14zm200 38h14v22h-14zm133-22h14v22h-14zm122 51h14v22h-14zm218-49h14v22h-14zm142 30h14v22h-14zm166-41h14v22h-14zm135 50h14v22h-14z"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".55" fill="#eaf4db" opacity=".6">
+                <path d="M2800 625q90-95 180 0 75-72 150 0 95-115 190 0 85-90 170 0 80-68 160 0 75-98 150 0 90-78 180 0 75-102 150 0 82-74 170 0v92H2800Z"/>
+                <path d="M4200 655q95-108 190 0 85-80 170 0 110-135 220 0 95-98 190 0 75-75 150 0 88-117 176 0 92-86 184 0 90-104 180 0v92H4200Z"/>
+              </g>
+              <g id="grass-hills" fill="#78c96f">
+                <path d="M0 620 Q210 440 450 610 T870 590 T1400 600 V760 H0Z"/>
+                <path d="M4200 660 Q4440 480 4680 640 T5120 550 T5600 580 V820 H4200Z"/>
+              </g>
+              <g fill="#398a58" stroke="#286d4b" stroke-width="5" stroke-linejoin="round">
+                <path d="M135 675V490h20v185Zm-47-152 57-90 57 90Zm-14 62 71-104 72 104Z"/>
+                <path d="M1080 628V468h20v160Zm-44-133 54-84 55 84Zm-13 57 67-99 67 99Z"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".68" fill="#f7cf8b" opacity=".74">
+                <path d="M385 702q115-95 230 0t230 0q130-95 260 0v22H385Z"/>
+                <path d="M4260 723q105-78 210 0t210 0q120-90 240 0t240 0v20H4260Z"/>
+              </g>
+              <path d="M0 700 Q300 690 600 704 T1120 690 T1400 700 V900 H0Z" fill="url(#soil)"/>
+              <path d="M0 693 Q300 684 600 697 T1120 683 T1400 693" fill="none" stroke="#65bd62" stroke-width="24" stroke-linecap="round"/>
+              <path d="M530 900q-30-70 58-131 38-27 90-75 31 44-5 78-64 62-76 128Z" fill="#c98a56" opacity=".7"/>
+              <path d="M0 745q320-20 620 0t780 0" fill="none" stroke="#d88e61" stroke-width="9" opacity=".45"/>
+              <g fill="#e1a56a" opacity=".7">
+                <circle cx="170" cy="770" r="13"/><circle cx="420" cy="830" r="19"/><circle cx="740" cy="780" r="12"/><circle cx="1080" cy="835" r="18"/>
+                <circle cx="310" cy="875" r="8"/><circle cx="930" cy="865" r="11"/><circle cx="1260" cy="790" r="9"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".82" fill="#4a9e5d">
+                <path d="M250 699q-24-54 0-98 24 44 0 98m-19-49-25-23m44 23 25-28" stroke="#4a9e5d" stroke-width="9" stroke-linecap="round"/>
+                <path d="M900 694q-19-45 0-82 19 37 0 82m-16-41-21-19m37 18 21-23" stroke="#4a9e5d" stroke-width="8" stroke-linecap="round"/>
+                <path d="M1270 696q-20-45 0-83 20 38 0 83m-16-42-21-18m37 18 20-23" stroke="#4a9e5d" stroke-width="8" stroke-linecap="round"/>
+              </g>
+
+              <path d="M1400 242 Q1530 220 1660 242 T1920 242 T2180 242 T2440 242 T2700 242 T2800 242 V900 H1400Z" fill="#137d9a" opacity=".62"/>
+              <g fill="#e1fff1" opacity=".11">
+                <path d="M1460 246 1530 246 1735 900h-195Z"/><path d="M1745 246h54l165 654h-120Z"/>
+                <path d="M2250 246h66l145 654h-176Z"/><path d="M2570 246h48l115 654h-95Z"/>
+              </g>
+              <path d="M1400 246 Q1530 224 1660 246 T1920 246 T2180 246 T2440 246 T2700 246 T2800 246" fill="none" stroke="#a9f5ee" stroke-width="12"/>
+              <g fill="#b5f7ef" opacity=".36">
+                <circle cx="1540" cy="350" r="25"/><circle cx="1780" cy="480" r="12"/><circle cx="2050" cy="365" r="18"/><circle cx="2470" cy="445" r="29"/><circle cx="2670" cy="335" r="13"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".34" fill="#c6f4e9" opacity=".68">
+                <path d="M1570 390q36-29 72 0l-18 17h-38Z"/><path d="m1642 390 20-14-6 15 15 9-22 5-9-15Z"/>
+                <path d="M2210 455q31-25 62 0l-16 15h-31Z"/><path d="m2272 455 18-12-5 13 14 8-20 4-8-13Z"/>
+                <path d="M2515 355q25-20 50 0l-13 12h-25Z"/><path d="m2565 355 15-10-4 11 12 7-17 4-7-12Z"/>
+              </g>
+              <g class="cloud-layer" fill="#b8f5e8" opacity=".32">
+                <circle cx="1500" cy="330" r="5"/><circle cx="1830" cy="405" r="8"/><circle cx="1975" cy="320" r="5"/>
+                <circle cx="2320" cy="388" r="6"/><circle cx="2630" cy="420" r="9"/>
+              </g>
+              <g fill="#fa8b7b">
+                <path d="M1430 790q-30-72 0-130 30 58 0 130m-28-67-35-32m63 33 34-41" stroke="#fa8b7b" stroke-width="16" stroke-linecap="round"/>
+                <path d="M2720 808q-27-67 0-120 27 53 0 120m-25-61-32-31m57 30 31-37" stroke="#fa8b7b" stroke-width="14" stroke-linecap="round"/>
+              </g>
+              <g fill="#ffd47a">
+                <path d="M1640 760q-60-65 0-132 60 67 0 132Z"/><path d="M2370 835q-60-67 0-136 60 69 0 136Z"/>
+              </g>
+              <g class="skills-environment-labels" fill="#fff" opacity=".8" font-family="system-ui,sans-serif" font-weight="800">
+                <text x="1460" y="505" font-size="31">PYTHON</text><text x="1740" y="565" font-size="30">AI / RAG</text>
+                <text x="2030" y="480" font-size="28">HTML / CSS</text><text x="2290" y="625" font-size="27">SIMULATION</text>
+                <text x="2530" y="520" font-size="25">JAVASCRIPT</text>
+              </g>
+              <path d="M1400 760 Q1730 735 2050 765 T2460 750 T2800 770 V900 H1400Z" fill="#07536d"/>
+              <path d="M1400 754 Q1730 729 2050 759 T2460 744 T2800 764" fill="none" stroke="#76dac6" stroke-width="15"/>
+              <g fill="#f3c278" opacity=".75">
+                <path d="M1440 758q-39-55 0-108 39 53 0 108m-31-54-32-29m63 29 32-35"/>
+                <path d="M2762 769q-32-48 0-92 32 44 0 92m-26-46-27-25m53 25 27-29"/>
+                <path d="M1880 768q-27-41 0-78 27 37 0 78m-22-39-22-20m44 20 22-24"/>
+              </g>
+              <g fill="#f8a783" opacity=".85">
+                <path d="M1500 790q-20-45 0-82 20 37 0 82m-18-41-22-19m40 19 22-23"/>
+                <path d="M2680 795q-22-47 0-86 22 39 0 86m-18-43-23-20m41 20 22-25"/>
+              </g>
+
+              <g fill="none" stroke="#597883" stroke-width="8" stroke-linecap="round">
+                <path d="M2825 720V555h22m-22 60h22M4175 720V535h-24m24 72h-24"/>
+                <path d="M2825 555l-18 17m18-17 18 17m1332-37-18 17m18-17 18 17"/>
+              </g>
+              <g fill="#fff3c8" stroke="#6b8490" stroke-width="4">
+                <circle cx="2825" cy="548" r="13"/><circle cx="4175" cy="528" r="13"/>
+              </g>
+              <image href="assets/images/home-astratrack.svg" data-landmark="0" x="2865" y="300" width="250" height="420" preserveAspectRatio="xMidYMax meet" aria-label="AstraTrack optical communication research station"/>
+              <image href="assets/images/home-momentum.svg" data-landmark="1" x="3135" y="300" width="250" height="420" preserveAspectRatio="xMidYMax meet" aria-label="Momentum AI planning and execution command center"/>
+              <image href="assets/images/home-suspension.svg" data-landmark="2" x="3405" y="300" width="250" height="420" preserveAspectRatio="xMidYMax meet" aria-label="Suspension Dynamics engineering workshop"/>
+              <image href="assets/images/home-verifiable.svg" data-landmark="3" x="3675" y="300" width="250" height="420" preserveAspectRatio="xMidYMax meet" aria-label="OpenVerifiableLLM model verification laboratory"/>
+              <image href="assets/images/home-rag.svg" data-landmark="4" x="3945" y="300" width="250" height="420" preserveAspectRatio="xMidYMax meet" aria-label="AI PDF Chatbot document research library"/>
+              <g class="project-signs" font-family="system-ui,sans-serif" font-weight="900" text-anchor="middle">
+                <g data-landmark="0" transform="translate(2990 610)">
+                  <rect x="-112" y="0" width="224" height="54" rx="17" fill="#fff5d5" stroke="#a7684e" stroke-width="5"/>
+                  <circle cx="-82" cy="27" r="16" fill="#418da1"/><text x="-82" y="33" fill="#fff" font-size="16">1</text>
+                  <text x="16" y="34" fill="#70483e" font-size="18">AstraTrack</text>
+                </g>
+                <g data-landmark="1" transform="translate(3260 610)">
+                  <rect x="-112" y="0" width="224" height="54" rx="17" fill="#fff5d5" stroke="#a7684e" stroke-width="5"/>
+                  <circle cx="-82" cy="27" r="16" fill="#438d73"/><text x="-82" y="33" fill="#fff" font-size="16">2</text>
+                  <text x="19" y="34" fill="#70483e" font-size="17">Momentum AI</text>
+                </g>
+                <g data-landmark="2" transform="translate(3530 610)">
+                  <rect x="-112" y="0" width="224" height="54" rx="17" fill="#fff5d5" stroke="#a7684e" stroke-width="5"/>
+                  <circle cx="-82" cy="27" r="16" fill="#c56c53"/><text x="-82" y="33" fill="#fff" font-size="16">3</text>
+                  <text x="20" y="34" fill="#70483e" font-size="17">Suspension</text>
+                </g>
+                <g data-landmark="3" transform="translate(3800 610)">
+                  <rect x="-112" y="0" width="224" height="54" rx="17" fill="#fff5d5" stroke="#a7684e" stroke-width="5"/>
+                  <circle cx="-82" cy="27" r="16" fill="#685e9b"/><text x="-82" y="33" fill="#fff" font-size="16">4</text>
+                  <text x="17" y="34" fill="#70483e" font-size="14" textLength="148" lengthAdjust="spacingAndGlyphs">OpenVerifiableLLM</text>
+                </g>
+                <g data-landmark="4" transform="translate(4060 610)">
+                  <rect x="-112" y="0" width="224" height="54" rx="17" fill="#fff5d5" stroke="#a7684e" stroke-width="5"/>
+                  <circle cx="-82" cy="27" r="16" fill="#d09346"/><text x="-82" y="33" fill="#fff" font-size="16">5</text>
+                  <text x="16" y="34" fill="#70483e" font-size="18">RAG study</text>
+                </g>
+              </g>
+              <path d="M2800 720 Q3150 720 3500 710 T4200 720 V900 H2800Z" fill="url(#soil)"/>
+              <path d="M2800 712 Q3150 712 3500 702 T4200 712" fill="none" stroke="#78c96f" stroke-width="22" stroke-linecap="round"/>
+              <path d="M2800 755q350-17 700 0t700 0" fill="none" stroke="#d88e61" stroke-width="12" opacity=".58"/>
+              <g fill="#e1a56a" opacity=".7">
+                <circle cx="2890" cy="790" r="12"/><circle cx="3170" cy="846" r="17"/><circle cx="3450" cy="787" r="11"/>
+                <circle cx="3740" cy="850" r="15"/><circle cx="4025" cy="790" r="12"/>
+              </g>
+              <g class="parallax-layer" data-parallax=".76" fill="#3e9a61">
+                <path d="M3100 710q-23-52 0-94 23 42 0 94m-19-47-24-22m43 22 24-27" stroke="#3e9a61" stroke-width="9" stroke-linecap="round"/>
+                <path d="M3635 707q-19-44 0-80 19 36 0 80m-16-40-20-18m36 18 20-23" stroke="#3e9a61" stroke-width="8" stroke-linecap="round"/>
+                <path d="M3895 712q-20-47 0-85 20 38 0 85m-17-42-21-19m38 19 21-24" stroke="#3e9a61" stroke-width="8" stroke-linecap="round"/>
+              </g>
+
+              <g fill="#fff2b0">
+                <circle cx="4350" cy="180" r="12"/><circle cx="4540" cy="290" r="8"/><circle cx="4770" cy="150" r="13"/>
+                <circle cx="4990" cy="250" r="10"/><circle cx="5230" cy="140" r="12"/><circle cx="5460" cy="270" r="8"/>
+              </g>
+              <g stroke="#fff4c0" stroke-width="5" opacity=".85">
+                <path d="m4430 510 9 23 25 2-19 15 6 24-21-13-21 13 6-24-19-15 25-2z"/>
+                <path d="m5100 550 8 19 21 2-16 13 5 21-18-11-18 11 5-21-16-13 21-2z"/>
+              </g>
+              <g fill="#fc8d68">
+                <path d="M4460 590c-48-46 15-114 49-44 34-70 97-2 49 44l-49 57z"/>
+                <path d="M5250 520c-43-42 14-99 45-38 31-61 88-4 45 38l-45 52z"/>
+              </g>
+              <path d="M4200 760 L4470 760 L4650 720 L4810 665 L4980 605 L5140 540 L5310 500 L5600 470 V900 H4200Z" fill="url(#soil)"/>
+              <path d="M4200 750 L4470 750 L4650 710 L4810 655 L4980 595 L5140 530 L5310 490 L5600 460" fill="none" stroke="#67bd65" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+              <g fill="#68b969">
+                <circle cx="4520" cy="710" r="25"/><circle cx="4820" cy="630" r="20"/><circle cx="5110" cy="510" r="24"/>
+              </g>
+              <path d="M5480 490v-115h14v115m-8-110 100 35-100 35" fill="#fff1b3" stroke="#df7657" stroke-width="7" stroke-linejoin="round"/>
+              <text x="140" y="660" fill="#fff7d9" font-size="27" font-family="system-ui,sans-serif" font-weight="800">START HERE</text>
+              <text x="4370" y="700" fill="#704a43" font-size="31" font-family="system-ui,sans-serif" font-weight="900">NEXT: BIGGER THINGS</text>
+            </g>
+          </svg>
+
+          <div class="intro-title" id="intro-title" aria-hidden="true">
+            <span class="hero-name-line" id="hero-name-line"></span>
+            <span class="hero-name-line hero-name-last" id="hero-name-last"></span>
+            <span class="hero-ribbon">An illustrated portfolio adventure</span>
+          </div>
+
+          <svg class="avatar is-idle" id="avatar" data-direction="right" viewBox="0 0 150 220" role="img" aria-label="Original illustrated character in a teal hoodie and backpack">
+            <defs>
+              <linearGradient id="hero-avatar-skin" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#dfa17e"/>
+                <stop offset=".52" stop-color="var(--skin-color)"/>
+                <stop offset="1" stop-color="#a9624c"/>
+              </linearGradient>
+              <linearGradient id="hero-avatar-hair" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#3d3944"/>
+                <stop offset=".48" stop-color="var(--hair-color)"/>
+                <stop offset="1" stop-color="#171a24"/>
+              </linearGradient>
+            </defs>
+            <g class="avatar-facing">
+              <ellipse cx="78" cy="215" rx="43" ry="5" fill="#263f53" opacity=".16"/>
+              <g class="avatar-backpack">
+                <path d="M37 99q-9 3-9 14v34q1 10 10 11h17q9-2 9-11v-37q-1-10-9-12Z" fill="var(--pack-color)" stroke="#754c43" stroke-width="3.5" stroke-linejoin="round"/>
+                <path d="M31 119q15-8 31 0v22q-16-7-31 0Z" fill="#d96850" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M37 125h18m-18 7h18" stroke="#f8e6ba" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M49 98q9 6 11 21m-16-21q-9 6-11 20" fill="none" stroke="#f3c477" stroke-width="4" stroke-linecap="round"/>
+              </g>
+              <g class="avatar-legs">
+                <path d="M54 148q22 5 47 0l-2 16q-21 7-44 0Z" fill="#46546b" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round"/>
+                <g class="leg-swing leg-left">
+                  <path d="M55 158q11-7 24 0l-5 26q-9 6-20-1Z" fill="#344b67" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round"/>
+                  <path d="m58 162 15 4m-13 5 13 3" fill="none" stroke="#637189" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+                  <g class="knee knee-left">
+                    <path d="M54 180q10 7 21 1l-5 25q-8 6-15 0Z" fill="#31465f" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round"/>
+                    <path d="m57 187 13 4" stroke="#66758c" stroke-width="2" stroke-linecap="round"/>
+                    <g class="foot foot-left">
+                      <path d="M54 201q8 4 16 0l8 8q5 6-3 9H42q-5-2 1-9Z" fill="#fff2d6" stroke="#344b5c" stroke-width="3.5" stroke-linejoin="round"/>
+                      <path d="M44 215h32" stroke="#e37c58" stroke-width="3" stroke-linecap="round"/>
+                      <path d="M61 207h9" stroke="#718493" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                  </g>
+                </g>
+                <g class="leg-swing leg-right">
+                  <path d="M79 158q12-7 24 0l2 27q-11 6-21 0Z" fill="#3c506d" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round"/>
+                  <path d="m84 163 14 4m-13 5 14 3" fill="none" stroke="#637189" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+                  <g class="knee knee-right">
+                    <path d="M83 181q10 6 21 0l5 25q-8 7-16 1Z" fill="#31465f" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round"/>
+                    <path d="m88 189 14 3" stroke="#66758c" stroke-width="2" stroke-linecap="round"/>
+                    <g class="foot foot-right">
+                      <path d="M94 202q8 4 15 0l8 8q4 6-4 8H84q-5-3 2-9Z" fill="#fff2d6" stroke="#344b5c" stroke-width="3.5" stroke-linejoin="round"/>
+                      <path d="M86 215h32" stroke="#e37c58" stroke-width="3" stroke-linecap="round"/>
+                      <path d="M102 208h9" stroke="#718493" stroke-width="2" stroke-linecap="round"/>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g class="avatar-arms">
+                <g class="arm-swing arm-left">
+                  <path d="M53 100q-9-4-14 5l-7 25q-2 9 7 12l10-25Z" fill="var(--shirt-color)" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round"/>
+                  <g class="forearm forearm-left">
+                    <path d="M35 135q7 2 13-1l-3 20q-2 8-10 7-7-2-5-9Z" fill="var(--shirt-color)" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round"/>
+                    <path d="M33 153q4-6 10-1l2 7q-2 7-8 6-6-2-4-12Z" fill="var(--skin-color)" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="m39 157 2 4" stroke="#e8aa84" stroke-width="2" stroke-linecap="round"/>
+                  </g>
+                </g>
+                <g class="arm-swing arm-right">
+                  <path d="M103 100q10-4 15 5l8 25q2 9-7 12l-11-25Z" fill="var(--shirt-color)" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round"/>
+                  <g class="forearm forearm-right">
+                    <path d="M125 135q-7 2-13-1l3 20q2 8 10 7 7-2 5-9Z" fill="var(--shirt-color)" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round"/>
+                    <path d="M127 153q-4-6-10-1l-2 7q2 7 8 6 6-2 4-12Z" fill="var(--skin-color)" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="m121 157-2 4" stroke="#e8aa84" stroke-width="2" stroke-linecap="round"/>
+                  </g>
+                </g>
+              </g>
+              <g class="avatar-torso">
+                <path d="M53 94q20-13 47-5 11 4 16 15l-4 49q-27 9-64 0l-4-43q0-11 9-16Z" fill="var(--shirt-color)" stroke="#174c58" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M82 78q9 5 19 0v17q-9 7-19 0Z" fill="url(#hero-avatar-skin)" stroke="#754c43" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M67 91q12 13 25 1l8 11q-15 16-39 0Z" fill="#176f78" stroke="#174c58" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M70 101q7 7 15 0m-6 8v39" fill="none" stroke="#c4e7d8" stroke-width="3" stroke-linecap="round"/>
+                <path d="M65 120q10-8 20 0l-2 4H66Z" fill="#f3ca75" opacity=".9"/>
+                <path d="M57 137q19-7 39 0l5 12q-25 8-49 0Z" fill="#176f78" stroke="#174c58" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M62 142h28m-21 5h14" fill="none" stroke="#7ed0c1" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M53 107q-4 12 1 23m51-22q5 12 1 24" fill="none" stroke="#56a8a7" stroke-width="3" stroke-linecap="round"/>
+                <path d="M55 154q23 7 54 0" fill="none" stroke="#f4d395" stroke-width="3" stroke-linecap="round"/>
+              </g>
+              <g class="avatar-head">
+                <path d="M63 57q-7-25 3-41Q75 1 94 2q20 0 31 16 10 15 4 40l-5 18q-6 8-15 9l-4-20H78l-3 21q-10-2-15-11Z" fill="url(#hero-avatar-hair)" stroke="#1b2631" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M64 53q-7-4-9 4 0 10 10 13l5-3m50-14q8-4 10 4 0 10-11 13l-5-3Z" fill="url(#hero-avatar-skin)" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M63 57q1-5 6-4m50 0q5-1 6 4" fill="none" stroke="#a96049" stroke-width="2" stroke-linecap="round"/>
+                <path d="M91 20c-17 0-27 12-28 29-1 13 3 25 10 33 5 6 11 9 19 9 8 0 15-3 20-9 7-8 10-20 9-33-1-17-12-29-30-29Z" fill="url(#hero-avatar-skin)" stroke="#754c43" stroke-width="2.8" stroke-linejoin="round"/>
+                <path d="M65 58q2 15 8 22m46-22q-2 15-8 22" fill="none" stroke="#a9614b" stroke-width="2" stroke-linecap="round" opacity=".58"/>
+                <path d="M74 68q6 4 11 1m13 1q6 3 11-1" fill="none" stroke="#d88a6b" stroke-width="3.5" stroke-linecap="round" opacity=".48"/>
+                <path d="M64 43Q63 23 78 12 90 3 105 8q18 5 22 26-9-10-20-11-11-1-20 7-10 10-23 13Z" fill="url(#hero-avatar-hair)" stroke="#1b2631" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M67 43q12-5 19-16 10-13 25-10 8 1 14 7-11-5-20-1-9 3-15 12-8 10-22 13Z" fill="#34313c" stroke="#1b2631" stroke-width="2.3" stroke-linejoin="round"/>
+                <path d="M71 29q9-13 21-15m15-1q9 2 15 9" fill="none" stroke="#68616a" stroke-width="2.4" stroke-linecap="round" opacity=".72"/>
+                <path d="M75 48q5-4 11-1m15 0q5-3 11 1" fill="none" stroke="#29252e" stroke-width="3.5" stroke-linecap="round"/>
+                <g class="avatar-eyes">
+                  <ellipse cx="80" cy="57" rx="5.2" ry="6.3" fill="#fffaf0" stroke="#754c43" stroke-width="1.2"/>
+                  <ellipse cx="104" cy="57" rx="5.2" ry="6.3" fill="#fffaf0" stroke="#754c43" stroke-width="1.2"/>
+                  <ellipse cx="81" cy="58" rx="3.1" ry="4.1" fill="#293642"/>
+                  <ellipse cx="103" cy="58" rx="3.1" ry="4.1" fill="#293642"/>
+                  <circle cx="82" cy="56.5" r="1.35" fill="#fff"/><circle cx="104" cy="56.5" r="1.35" fill="#fff"/>
+                </g>
+                <path d="M92 59q-1 5-4 9 1 2 5 2" fill="none" stroke="#965b48" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M87 71q5 3 9 0" fill="none" stroke="#a96c55" stroke-width="1.5" stroke-linecap="round" opacity=".72"/>
+                <path d="M83 77q9 7 18 0-2 9-9 9-7 0-9-9Z" fill="#8f4e48"/>
+                <path d="M86 78q6 3 12 0" fill="none" stroke="#fff1df" stroke-width="2" stroke-linecap="round"/>
+                <path d="M69 70q5 3 9 1m24 0q5 2 9-1" fill="none" stroke="#d88a6b" stroke-width="3.3" stroke-linecap="round" opacity=".72"/>
+              </g>
+            </g>
+          </svg>
+
+          <div class="chapter-panel" id="chapter-panel" aria-live="polite" aria-atomic="true"></div>
+          <div class="journey-hud" aria-label="Journey controls">
+            <div class="chapter-shortcuts" role="group" aria-label="Jump to chapter">
+              <button type="button" data-chapter="0">Start</button>
+              <button type="button" data-chapter="1">Skills</button>
+              <button type="button" data-chapter="2">Projects</button>
+              <button type="button" data-chapter="3">Contact</button>
+            </div>
+            <div class="progress-row">
+              <button class="journey-button" id="previous-button" type="button" aria-label="Go to previous part">← Previous</button>
+              <label class="sr-only" for="journey-progress">Journey progress</label>
+              <progress id="journey-progress" max="100" value="0">0%</progress>
+              <button class="journey-button" id="next-button" type="button" aria-label="Go to next part">Next →</button>
+            </div>
+            <p class="journey-hint" id="journey-hint">Scroll, use ← →, or choose a chapter</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-tagline" id="footer-tagline"></p>
+    <p class="footer-copy">© 2026 Vinay Shambuling Bichchali · Built with HTML, CSS, and  JavaScript.</p>
+    <a class="download-link" id="resume-download" href="#" hidden>Download text résumé</a>
+  </footer>
+</body>
+</html>

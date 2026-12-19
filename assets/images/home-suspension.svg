@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 420" role="img" aria-labelledby="title desc">
+  <title id="title">Suspension Dynamics engineering workshop</title>
+  <desc id="desc">A mechanical garage shows a car, wheel, spring, and double-wishbone suspension arms.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f8e6c6"/><stop offset="1" stop-color="#d89c70"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#425766" flood-opacity=".22"/></filter>
+  </defs>
+  <ellipse cx="130" cy="397" rx="112" ry="15" fill="#52766e" opacity=".22"/>
+  <path d="M29 365q101-23 202 0v32H29Z" fill="#739e71"/>
+  <path d="M35 355V188q0-12 12-12h166q12 0 12 12v167Z" fill="url(#wall)" stroke="#745c53" stroke-width="7" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M25 190 130 98l105 92Z" fill="#708e9a" stroke="#745c53" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M57 213h146v142H57z" fill="#526c76" stroke="#745c53" stroke-width="6"/>
+  <path d="M69 225h122v118H69z" fill="#d9e8d9"/>
+  <path d="M69 290q25-45 54-45 28 0 68 45v53H69Z" fill="#e8a55d"/>
+  <path d="M68 291h124m-124 0v52m124-52v52" fill="none" stroke="#765c51" stroke-width="6"/>
+  <path d="M76 286q28-28 55-28t50 28" fill="none" stroke="#fff0cb" stroke-width="5"/>
+  <circle cx="92" cy="333" r="25" fill="#293d4b" stroke="#f8e9c9" stroke-width="6"/>
+  <circle cx="92" cy="333" r="8" fill="#e8a55d"/><circle cx="176" cy="333" r="25" fill="#293d4b" stroke="#f8e9c9" stroke-width="6"/>
+  <circle cx="176" cy="333" r="8" fill="#e8a55d"/>
+  <path d="m94 291 28-29 25 27m-51 8 52-6 28 18m-55-45v44" fill="none" stroke="#3b7c8b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 265l-9 10 18 7-18 8 18 8-18 8 18 8-18 9" fill="none" stroke="#d66d50" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M129 255v-23m-17 0h35m-47 108h106" stroke="#745c53" stroke-width="7" stroke-linecap="round"/>
+  <path d="M43 366h174" stroke="#f1ca7e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M37 378q-15-24 0-45 15 21 0 45m-11-23-13-12m24 12 13-13M224 378q-15-24 0-45 15 21 0 45m-11-23-13-12m24 12 13-13" fill="none" stroke="#438d67" stroke-width="6" stroke-linecap="round"/>
+  <path d="M53 205h22m110 0h22" stroke="#f2c877" stroke-width="6" stroke-linecap="round"/>
+</svg>

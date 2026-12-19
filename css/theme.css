@@ -1,0 +1,498 @@
+.theme-toggle {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.32rem 0.72rem;
+  border: 1.5px solid rgba(112, 75, 66, 0.32);
+  border-radius: 999px;
+  color: #20394c;
+  background: #fff1d2;
+  font-size: 0.76rem;
+  font-weight: 850;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+  border-color: #1e6f73;
+  color: #1e6f73;
+  background: #e5f7f5;
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #e6a84d;
+  outline-offset: 3px;
+}
+
+.theme-icon { width: 16px; height: 16px; flex: 0 0 auto; }
+.theme-icon-sun { display: none; }
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-base: #142a36;
+  --bg-panel: #203a47;
+  --bg-glass: rgba(29, 52, 64, 0.96);
+  --text-white: #f4f0e2;
+  --text-muted: #c5d2ce;
+  --text-dim: #d7bc91;
+  --accent: #f1a071;
+  --accent-soft: #78d0c8;
+  --accent-glow: rgba(241, 160, 113, 0.3);
+  --border: rgba(197, 210, 206, 0.25);
+  --sky: #18374a;
+  --grass: #397451;
+  --soil: #704b39;
+  --ink: #f4f0e2;
+  --paper: #1c3542;
+  --panel: rgba(29, 52, 64, 0.97);
+  --panel-edge: #8e7962;
+}
+
+html[data-theme="dark"] body {
+  color: #f4f0e2;
+  background-color: #142a36;
+}
+
+html[data-theme="dark"] .site-header {
+  color: #f4f0e2;
+  border-color: rgba(197, 210, 206, 0.18);
+  background-color: rgba(20, 42, 54, 0.94);
+}
+
+html[data-theme="dark"] .nav-brand,
+html[data-theme="dark"] .nav-links li a {
+  color: #e9eee2;
+}
+
+html[data-theme="dark"] .nav-links li a:hover,
+html[data-theme="dark"] .nav-links li a.active,
+html[data-theme="dark"] .nav-links li a[aria-current="page"] {
+  color: #8cddd0;
+  background: rgba(120, 208, 200, 0.13);
+}
+
+html[data-theme="dark"] .nav-links {
+  border-color: #526e74;
+  background-color: rgba(26, 48, 59, 0.98);
+}
+
+html[data-theme="dark"] .theme-toggle {
+  border-color: #718589;
+  color: #f4f0e2;
+  background: #314b55;
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+  border-color: #8cddd0;
+  color: #bceee4;
+  background: #385b62;
+}
+
+html[data-theme="dark"] .theme-icon-moon { display: none; }
+html[data-theme="dark"] .theme-icon-sun { display: block; }
+
+html[data-theme="dark"] body.adventure-page,
+html[data-theme="dark"] body.codeforces-page {
+  color: #f4f0e2;
+  background: #142a36;
+}
+
+html[data-theme="dark"] .nav {
+  border-color: rgba(197, 210, 206, 0.24);
+  background: rgba(25, 48, 60, 0.94);
+  box-shadow: 0 5px 0 rgba(5, 16, 22, 0.24), 0 12px 30px rgba(5, 16, 22, 0.24);
+}
+
+html[data-theme="dark"] .read-toggle,
+html[data-theme="dark"] .nav-toggle {
+  border-color: #839491;
+  color: #f4f0e2;
+  background: #243f4b;
+  box-shadow: 0 3px 0 #111f27;
+}
+
+html[data-theme="dark"] .read-toggle:hover,
+html[data-theme="dark"] .nav-toggle:hover {
+  background: #385b62;
+}
+
+html[data-theme="dark"] .nav-toggle-bar { background: #f4f0e2; }
+
+html[data-theme="dark"] .world-stage { background: #18374a; }
+html[data-theme="dark"] .world-art { filter: brightness(0.82) saturate(0.88); }
+html[data-theme="dark"] #intro-sky-top { stop-color: #17364b; }
+html[data-theme="dark"] #intro-sky-gradient stop[offset=".62"] { stop-color: #31596a; }
+html[data-theme="dark"] #intro-sky-horizon { stop-color: #596b5a; }
+html[data-theme="dark"] #water stop:first-child { stop-color: #207e91; }
+html[data-theme="dark"] #water stop[offset=".5"] { stop-color: #145d77; }
+html[data-theme="dark"] #water stop:last-child { stop-color: #103c58; }
+html[data-theme="dark"] #soil-top { stop-color: #80523b; }
+html[data-theme="dark"] #soil-bottom { stop-color: #53392f; }
+html[data-theme="dark"] .world-art .skills-environment-labels {
+  fill: #fffdf6;
+  opacity: 1;
+  filter: drop-shadow(0 1px 2px rgba(8, 29, 42, .9));
+}
+html[data-theme="dark"] .world-art .skills-environment-labels text {
+  stroke: #123846;
+  stroke-linejoin: round;
+  stroke-width: 2px;
+  paint-order: stroke fill;
+}
+
+html[data-theme="dark"] .chapter-panel { color: #f4f0e2; }
+html[data-theme="dark"] .chapter-panel .panel-subtitle { color: #8cddd0; }
+html[data-theme="dark"] .chapter-panel .panel-tools-label,
+html[data-theme="dark"] .chapter-panel .panel-skill-category { color: #d7bc91; }
+html[data-theme="dark"] .chapter-panel li { color: #293d4b; }
+html[data-theme="dark"] .chapter-panel a { color: #8cddd0; }
+html[data-theme="dark"] .chapter-panel a:hover { color: #f1a071; }
+html[data-theme="dark"] .chapter-panel .panel-socials a { color: #215e73; }
+html[data-theme="dark"] .chapter-panel .panel-socials a:hover { color: #8e3f2a; }
+
+html[data-theme="dark"] .resume-reader {
+  color: #f4f0e2;
+  background: #172f3b;
+}
+
+html[data-theme="dark"] .resume-home-link,
+html[data-theme="dark"] .resume-programming-link { color: #8cddd0; }
+html[data-theme="dark"] .resume-skill-grid > div {
+  border-color: #526e74;
+  background: #203a47;
+}
+
+html[data-theme="dark"] .resume-reader .eyebrow,
+html[data-theme="dark"] .reader-section a { color: #f1a071; }
+
+html[data-theme="dark"] .reader-section { border-color: #52676b; }
+html[data-theme="dark"] .reader-projects li,
+html[data-theme="dark"] .reader-close,
+html[data-theme="dark"] .download-link {
+  border-color: #708080;
+  color: #f4f0e2;
+  background: #243f4b;
+  box-shadow: 0 3px 0 #111f27;
+}
+
+html[data-theme="dark"] .aspiration-note {
+  border-color: #e8ad69;
+  color: #f4f0e2;
+  background: #3a3b32;
+}
+
+html[data-theme="dark"] .journey-footer,
+html[data-theme="dark"] .contact-footer,
+html[data-theme="dark"] .about-footer {
+  background-color: #172f3b;
+}
+
+html[data-theme="dark"] .codeforces-activity {
+  color: #f4f0e2;
+  background: #172f3b;
+}
+
+html[data-theme="dark"] body.codeforces-page .eyebrow { color: #f1a071; }
+html[data-theme="dark"] .programming-platform {
+  border-color: #657b78;
+  background: rgba(32, 58, 71, 0.78);
+  box-shadow: 4px 5px 0 rgba(7, 18, 23, 0.34);
+}
+html[data-theme="dark"] .activity-attribution { color: #c5d2ce; }
+html[data-theme="dark"] .activity-attribution a { color: #8cddd0; }
+
+html[data-theme="dark"] .activity-actions > a,
+html[data-theme="dark"] .activity-list a { color: #8cddd0; }
+
+html[data-theme="dark"] .activity-updated,
+html[data-theme="dark"] .activity-list small { color: #c5d2ce; }
+
+html[data-theme="dark"] .activity-status[data-state="error"] { color: #ff9a8b; }
+html[data-theme="dark"] .activity-status[data-state="success"] { color: #9cdda5; }
+
+html[data-theme="dark"] .activity-card {
+  border-color: #627b73;
+  color: #f4f0e2;
+  background: #203b47;
+}
+
+html[data-theme="dark"] .activity-stats div { background: #2b4650; }
+html[data-theme="dark"] .activity-stats dt { color: #c5d2ce; }
+html[data-theme="dark"] .activity-list li { border-color: #435b60; }
+html[data-theme="dark"] .submission-verdict { color: #f0d7b8; background: #544338; }
+html[data-theme="dark"] .submission-verdict.is-accepted { color: #c0ebbb; background: #294d3b; }
+
+html[data-theme="dark"] .inner-page::before,
+html[data-theme="dark"] .inner-page::after {
+  filter: brightness(0.55) saturate(0.72);
+}
+
+html[data-theme="dark"] .section-head,
+html[data-theme="dark"] .about-heading,
+html[data-theme="dark"] .about-intro-copy,
+html[data-theme="dark"] .about-journey,
+html[data-theme="dark"] .skills-heading,
+html[data-theme="dark"] .skills-universe,
+html[data-theme="dark"] .skill-detail,
+html[data-theme="dark"] .project-card,
+html[data-theme="dark"] .journey-station,
+html[data-theme="dark"] .journey-progress-wrap,
+html[data-theme="dark"] .contact-hero,
+html[data-theme="dark"] .contact-email-card,
+html[data-theme="dark"] .contact-socials,
+html[data-theme="dark"] .contact-social-card,
+html[data-theme="dark"] .about-narrative,
+html[data-theme="dark"] .focus-block,
+html[data-theme="dark"] .experiment-card,
+html[data-theme="dark"] .timeline-item {
+  border-color: #657b78;
+  color: #f4f0e2;
+  background-color: #203a47;
+  box-shadow: 4px 5px 0 rgba(7, 18, 23, 0.34);
+}
+
+html[data-theme="dark"] .section-head,
+html[data-theme="dark"] .about-heading,
+html[data-theme="dark"] .about-intro-copy,
+html[data-theme="dark"] .skills-heading,
+html[data-theme="dark"] .skills-universe,
+html[data-theme="dark"] .contact-hero,
+html[data-theme="dark"] .contact-socials {
+  background-image: none;
+}
+
+html[data-theme="dark"] .about-station,
+html[data-theme="dark"] .skill-category,
+html[data-theme="dark"] .skills-page .skill-category {
+  border-color: #657b78;
+  color: #f4f0e2;
+  background: #243f4b;
+  box-shadow: 4px 5px 0 rgba(7, 18, 23, 0.34);
+}
+
+html[data-theme="dark"] .about-learning,
+html[data-theme="dark"] .about-building,
+html[data-theme="dark"] .about-approach,
+html[data-theme="dark"] .skills-page .skill-category:nth-child(3n + 1),
+html[data-theme="dark"] .skills-page .skill-category:nth-child(3n + 2),
+html[data-theme="dark"] .skills-page .skill-category:nth-child(3n) {
+  background: #243f4b;
+}
+
+html[data-theme="dark"] .station-art,
+html[data-theme="dark"] .skill-map-frame,
+html[data-theme="dark"] .skills-map-frame {
+  border-color: #526e74;
+  background-color: #1a3441;
+}
+
+html[data-theme="dark"] .project-visual {
+  border-color: #526e74;
+  background: linear-gradient(180deg, #274759 0 66%, #355a49 66%);
+}
+
+html[data-theme="dark"] .project-body { background: #203a47; }
+
+html[data-theme="dark"] .contact-hero {
+  background:
+    radial-gradient(ellipse at 100% 100%, rgba(57, 116, 81, 0.25), transparent 48%),
+    linear-gradient(130deg, #203a47, #1a3441);
+}
+
+html[data-theme="dark"] .contact-social-card:hover,
+html[data-theme="dark"] .contact-copy-button:hover {
+  border-color: #8cddd0;
+  color: #e5f7ed;
+  background: #2c5155;
+}
+
+html[data-theme="dark"] .contact-copy-button {
+  border-color: #657b78;
+  color: #e6eee4;
+  background: #243f4b;
+}
+html[data-theme="dark"] .contact-copy-status { color: #8cddd0; }
+html[data-theme="dark"] .contact-copy-status[data-state="error"] { color: #ff9a8b; }
+html[data-theme="dark"] .contact-social-arrow { color: #d7bc91; }
+html[data-theme="dark"] .contact-social-card:hover .contact-social-arrow { color: #8cddd0; }
+
+html[data-theme="dark"] .about-heading h1,
+html[data-theme="dark"] .about-intro-copy h2,
+html[data-theme="dark"] .about-section-heading h2,
+html[data-theme="dark"] .about-journey-heading h2,
+html[data-theme="dark"] .about-station h3,
+html[data-theme="dark"] .skills-heading h1,
+html[data-theme="dark"] .skills-universe-heading h2,
+html[data-theme="dark"] .skill-category-heading h2,
+html[data-theme="dark"] .skill-detail-copy h3,
+html[data-theme="dark"] .skill-category-head h3,
+html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .project-title,
+html[data-theme="dark"] .journey-copy h2,
+html[data-theme="dark"] .contact-copy h1,
+html[data-theme="dark"] .contact-social-heading h2 {
+  color: #f4f0e2;
+  text-shadow: none;
+}
+
+html[data-theme="dark"] .about-subtitle,
+html[data-theme="dark"] .about-story p,
+html[data-theme="dark"] .about-section-heading > p,
+html[data-theme="dark"] .about-journey-heading > p,
+html[data-theme="dark"] .about-station > p:not(.station-number),
+html[data-theme="dark"] .skills-heading > div > p:last-child,
+html[data-theme="dark"] .skills-universe-heading > p,
+html[data-theme="dark"] .skill-category-heading > p,
+html[data-theme="dark"] .skills-note,
+html[data-theme="dark"] .skill-detail-copy > p:last-child,
+html[data-theme="dark"] .project-desc,
+html[data-theme="dark"] .journey-lead,
+html[data-theme="dark"] .journey-description,
+html[data-theme="dark"] .journey-phase,
+html[data-theme="dark"] .contact-invite,
+html[data-theme="dark"] .contact-social-heading > p {
+  color: #c5d2ce;
+}
+
+html[data-theme="dark"] .about-milestone { color: #f4f0e2; }
+html[data-theme="dark"] .about-milestone small { color: #c5d2ce; }
+html[data-theme="dark"] .about-milestone:hover,
+html[data-theme="dark"] .about-milestone:focus-visible {
+  color: #f4f0e2;
+  background: rgba(120, 208, 200, .15);
+}
+
+html[data-theme="dark"] .about-kicker,
+html[data-theme="dark"] .skills-kicker,
+html[data-theme="dark"] .contact-copy h1 span,
+html[data-theme="dark"] .contact-email-address,
+html[data-theme="dark"] .contact-social-card,
+html[data-theme="dark"] .journey-progress-copy span:last-child {
+  color: #8cddd0;
+}
+
+html[data-theme="dark"] .about-facts span,
+html[data-theme="dark"] .about-interests span,
+html[data-theme="dark"] .skill-badge,
+html[data-theme="dark"] .skill-detail-level {
+  border-color: #526e74;
+  color: #e6eee4;
+  background: #2b4850;
+}
+
+html[data-theme="dark"] .social-codechef {
+  border-color: #e5d4ae;
+  background: #fff1d2;
+}
+
+html[data-theme="dark"] .skill-detail-category,
+html[data-theme="dark"] .skill-badge-stage,
+html[data-theme="dark"] .station-number,
+html[data-theme="dark"] .contact-kicker,
+html[data-theme="dark"] .contact-email-label,
+html[data-theme="dark"] .contact-social-copy small,
+html[data-theme="dark"] .journey-location-label,
+html[data-theme="dark"] .journey-progress-copy {
+  color: #d7bc91;
+}
+
+html[data-theme="dark"] .skills-page .skills-level-key,
+html[data-theme="dark"] .skills-page .skill-category-number,
+html[data-theme="dark"] .skills-page .skill-category-summary {
+  color: #c5d2ce;
+}
+
+html[data-theme="dark"] .skills-page .skill-category-count {
+  border-color: #526e74;
+  color: #e6eee4;
+  background: #2b4850;
+}
+
+html[data-theme="dark"] .skills-page .skills-heading h1 em,
+html[data-theme="dark"] .skills-page .skill-category-select:hover h3,
+html[data-theme="dark"] .skills-page .skill-category-select:focus-visible h3 {
+  color: #8cddd0;
+}
+
+html[data-theme="dark"] .skills-page .level-key-building { background: #f1a071; }
+html[data-theme="dark"] .skills-page .level-key-learning { background: #8cddd0; }
+html[data-theme="dark"] .skills-page .level-key-exploring { background: #b9d886; }
+html[data-theme="dark"] .skills-page .level-key-practicing { background: #b7cde0; }
+
+html[data-theme="dark"] .journey-art-label,
+html[data-theme="dark"] .about-portrait-caption {
+  border-color: #657b78;
+  color: #f4f0e2;
+  background: rgba(29, 52, 64, 0.94);
+}
+
+html[data-theme="dark"] .projects .project-subtitle { color: #f1a071; }
+html[data-theme="dark"] .projects-intro { color: #c5d2ce; }
+html[data-theme="dark"] .projects .project-problem,
+html[data-theme="dark"] .projects .project-contribution {
+  border-color: #526e74;
+  color: #c5d2ce;
+  background: #243f4b;
+}
+html[data-theme="dark"] .projects .project-problem strong { color: #f1a071; }
+html[data-theme="dark"] .projects .project-contribution strong { color: #8cddd0; }
+html[data-theme="dark"] .projects .project-status { color: #c5d2ce; }
+html[data-theme="dark"] .projects .project-status strong { color: #f4f0e2; }
+html[data-theme="dark"] .projects .repo-pending { color: #d7bc91; }
+
+html[data-theme="dark"] .experiment-card h3,
+html[data-theme="dark"] .experiment-card h4,
+html[data-theme="dark"] .timeline-item h3 { color: #f4f0e2; }
+html[data-theme="dark"] .experiment-card p,
+html[data-theme="dark"] .timeline-event { color: #c5d2ce; }
+html[data-theme="dark"] .experiment-status { color: #8cddd0; }
+
+html[data-theme="dark"] .journey-stop[data-stage="aspirations"] .journey-route-pin,
+html[data-theme="dark"] .journey-stop[data-stage="aspirations"] .journey-year {
+  border-color: #9cdda5;
+  color: #183a2a;
+  background: #9cdda5;
+}
+html[data-theme="dark"] .journey-location .journey-location-label { color: #8e3f2a; }
+html[data-theme="dark"] .about-intro-copy h2 span { color: #8cddd0; }
+
+html[data-theme="dark"] .journey-progress {
+  border-color: #657b78;
+  background: #31474b;
+}
+
+@media (min-width: 769px) and (max-width: 980px) {
+  body:not(.adventure-page):not(.codeforces-page) .nav {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+  }
+
+  body:not(.adventure-page):not(.codeforces-page) .nav-links { gap: 0.2rem; }
+
+  body:not(.adventure-page):not(.codeforces-page) .nav-links li a {
+    padding-inline: 0.35rem;
+    font-size: 0.75rem;
+  }
+
+  body:not(.adventure-page):not(.codeforces-page) .theme-toggle {
+    gap: 0.3rem;
+    padding-inline: 0.5rem;
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 620px) {
+  html[data-theme="dark"] .nav-links {
+    border-color: #657b78;
+    background: #1c3542;
+    box-shadow: 0 5px 0 rgba(7, 18, 23, 0.45);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle { transition: none; }
+}

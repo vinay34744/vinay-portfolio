@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">OpenVerifiableLLM model release verification</title>
+  <desc id="desc">Model artifacts and replay records travel through a verification workflow toward a public trust gate.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#8bd9ec"/>
+      <stop offset="1" stop-color="#d9f0d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="518" cy="54" r="28" fill="#ffe89a"/>
+  <path d="M0 213q115-68 226-17t203-5q89-39 171 8v121H0Z" fill="#a5d595"/>
+  <path d="M0 252q142-34 267 2t333-13v79H0Z" fill="#65bd62"/>
+  <path d="M0 284q167-17 331 3t269-1v34H0Z" fill="#93613f"/>
+  <path d="M121 148h356" fill="none" stroke="#fffdf6" stroke-dasharray="7 9" stroke-linecap="round" stroke-width="9"/>
+  <path d="m455 135 20 13-20 13" fill="none" stroke="#278d91" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <g stroke="#704b42" stroke-width="3">
+    <rect x="42" y="82" width="104" height="124" rx="14" fill="#fffdf6"/>
+    <path d="M62 112h64m-64 15h46m-46 15h55" stroke="#d8c8a9" stroke-linecap="round" stroke-width="5"/>
+    <path d="m108 166 10 10-10 10" fill="none" stroke="#e77a52" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <rect x="183" y="96" width="92" height="96" rx="16" fill="#fff1d2"/>
+    <path d="M204 119h49m-49 14h34m-34 14h43" stroke="#d8c8a9" stroke-linecap="round" stroke-width="5"/>
+    <rect x="310" y="79" width="112" height="130" rx="22" fill="#e3f5f2"/>
+    <rect x="328" y="99" width="76" height="47" rx="10" fill="#fffdf6"/>
+    <circle cx="346" cy="122" r="5" fill="#e77a52" stroke="none"/>
+    <circle cx="366" cy="122" r="5" fill="#f5cb6b" stroke="none"/>
+    <circle cx="386" cy="122" r="5" fill="#278d91" stroke="none"/>
+    <path d="M337 163h59m-59 13h40" stroke="#a9d8c8" stroke-linecap="round" stroke-width="5"/>
+  </g>
+  <g transform="translate(475 78)">
+    <path d="M49 4 91 20v38c0 34-21 58-42 70C28 116 7 92 7 58V20Z" fill="#fffdf6" stroke="#704b42" stroke-linejoin="round" stroke-width="5"/>
+    <circle cx="45" cy="49" r="17" fill="none" stroke="#278d91" stroke-width="6"/>
+    <path d="m58 62 16 16" stroke="#278d91" stroke-linecap="round" stroke-width="7"/>
+    <path d="M28 94h43" stroke="#e77a52" stroke-dasharray="4 5" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <g fill="#fffdf6" stroke="#704b42" stroke-width="3">
+    <rect x="36" y="225" width="121" height="29" rx="14"/>
+    <rect x="177" y="225" width="106" height="29" rx="14"/>
+    <rect x="311" y="225" width="111" height="29" rx="14"/>
+    <rect x="471" y="225" width="109" height="29" rx="14"/>
+  </g>
+  <g fill="#704b42" font-family="ui-rounded, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">
+    <text x="96" y="244">SOURCE</text><text x="230" y="244">ARTIFACT</text>
+    <text x="366" y="244">REPLAY</text><text x="525" y="244">TRUST GATE</text>
+  </g>
+  <path d="M45 269h510" stroke="#fff1d2" stroke-dasharray="16 14" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="48" cy="69" r="5" fill="#fffdf6"/><circle cx="165" cy="63" r="4" fill="#f5cb6b"/>
+</svg>

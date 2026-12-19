@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Projects — Vinay Shambuling Bichchali</title><meta name="description" content="AI, simulation, engineering, and RAG projects." /><script src="js/theme.js"></script><link rel="stylesheet" href="css/style.css" /><link rel="stylesheet" href="css/theme.css" /></head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="nav" aria-label="Primary navigation"><a class="nav-brand" href="index.html">Vinay S. Bichchali</a><button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button><ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="skills.html">Skills</a></li><li><a class="active" href="projects.html">Projects</a></li><li><a href="journey.html">Journey</a></li><li><a href="codeforces.html">Programming</a></li><li><a href="contact.html">Contact</a></li><li class="theme-switch-item"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.3 8.3 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg><span data-theme-label>Dark mode</span></button></li></ul></nav></header>
+  <main id="main" class="inner-page">
+    <section class="projects" aria-label="Featured projects">
+      <div class="section-head projects-heading">
+        <div class="projects-heading-copy">
+          <p class="kicker"><span class="section-number">03</span> Projects / field notes</p>
+          <h1 class="section-title">Real builds — honest status</h1>
+          <p class="projects-intro">Optical tracking, personal productivity, simulation, model verification, and document-based AI.</p>
+        </div>
+        <svg class="projects-heading-art" viewBox="0 0 280 160" aria-hidden="true" focusable="false">
+          <circle cx="221" cy="39" r="22" fill="#f5cb6b"/>
+          <path d="M0 106 Q43 64 91 101 T184 91 T280 104 V160 H0Z" fill="#b5ec9a"/>
+          <path d="M0 127 Q48 95 101 123 T206 116 T280 125 V160 H0Z" fill="#65bd62"/>
+          <path d="M14 137h252v23H14z" fill="#93613f"/>
+          <path d="M53 119v-28m0 0-12 9m12-9 12 9m-12-9v-15" fill="none" stroke="#704b42" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+          <path d="M53 77l17-10 14 7-14 8z" fill="#278d91" stroke="#704b42" stroke-linejoin="round" stroke-width="3"/>
+          <path d="M83 74Q124 48 164 55" fill="none" stroke="#d96f4b" stroke-dasharray="5 6" stroke-linecap="round" stroke-width="3"/>
+          <path d="M166 48l16 7-15 8z" fill="#fffdf6" stroke="#704b42" stroke-linejoin="round" stroke-width="3"/>
+          <path d="M170 44v-8m-8 9-6-5m21 5 6-5" fill="none" stroke="#704b42" stroke-linecap="round" stroke-width="3"/>
+          <circle cx="14" cy="88" r="4" fill="#fffdf6"/>
+          <circle cx="250" cy="94" r="3" fill="#fffdf6"/>
+        </svg>
+      </div>
+      <div class="project-features">
+        <article class="project-card" data-status="built">
+          <div class="project-visual">
+            <img src="assets/images/astra-beam.svg" alt="Optical terminal aiming a tracking beam at a UAV target" />
+            <span class="project-scene-tag">Optical link</span>
+          </div>
+          <div class="project-body">
+            <div class="project-heading"><span class="project-index" aria-hidden="true">01</span><div><h2 class="project-title">AstraTrack</h2><p class="project-subtitle">AI-driven virtual camera tracking simulation for FSOC terminals</p></div></div>
+            <p class="project-desc">A pure-TypeScript optical terminal simulation with a detect-predict-track loop, Kalman filter, servo limits, status machine, disturbance injection, and scripted stress test.</p>
+            <div class="project-detail-grid">
+              <p class="project-problem"><strong>Problem:</strong> Mobile optical beams lose alignment and the link drops as terminals move.</p>
+              <p class="project-contribution"><strong>Contribution:</strong> Built the simulation engine and React/TypeScript UI.</p>
+            </div>
+            <ul class="project-tech"><li>React 19</li><li>Vite</li><li>TypeScript</li><li>Canvas 2D</li><li>Kalman filter</li></ul>
+            <div class="project-meta"><p class="project-status"><span class="status-indicator" aria-hidden="true"></span><strong>Status:</strong> Built — personal, hardware-independent simulation.</p><p class="repo-pending">Repository: link pending — local/private project</p></div>
+          </div>
+        </article>
+        <article class="project-card" data-status="built">
+          <div class="project-visual">
+            <img src="assets/images/momentum-loop.svg" alt="Four-step productivity loop: plan, execute, analyze, and adapt" />
+            <span class="project-scene-tag">Execution loop</span>
+          </div>
+          <div class="project-body">
+            <div class="project-heading"><span class="project-index" aria-hidden="true">02</span><div><h2 class="project-title">Momentum AI</h2><p class="project-subtitle">Execution Over Intention</p></div></div>
+            <p class="project-desc">A personal execution engine tracking planned, completed, and missed work through a Plan → Execute → Analyze → Adapt loop.</p>
+            <div class="project-detail-grid">
+              <p class="project-problem"><strong>Problem:</strong> Plans often never become completed work.</p>
+              <p class="project-contribution"><strong>Contribution:</strong> Built the engine, state manager, migration logic, timetable, and PWA.</p>
+            </div>
+            <ul class="project-tech"><li>HTML5</li><li>CSS3</li><li>Vanilla JS</li><li>LocalStorage</li><li>PWA</li></ul>
+            <div class="project-meta"><p class="project-status"><span class="status-indicator" aria-hidden="true"></span><strong>Status:</strong> Built — actively iterated.</p><p class="repo-pending">Repository: link pending</p></div>
+          </div>
+        </article>
+        <article class="project-card" data-status="built">
+          <div class="project-visual">
+            <img src="assets/images/suspension-schematic.svg" alt="Double-wishbone suspension with spring, damper, control arms, and wheel" />
+            <span class="project-scene-tag">Suspension lab</span>
+          </div>
+          <div class="project-body">
+            <div class="project-heading"><span class="project-index" aria-hidden="true">03</span><div><h2 class="project-title">Suspension Dynamics Simulation</h2><p class="project-subtitle">Advanced suspension arm and spring linkage simulation</p></div></div>
+            <p class="project-desc">A simplified double-wishbone simulator with road profiles, numerical dynamics, kinematics, 3D assembly visualization, response plots, and downloadable results.</p>
+            <div class="project-detail-grid">
+              <p class="project-problem"><strong>Problem:</strong> Model suspension response and force transmission through linkage geometry.</p>
+              <p class="project-contribution"><strong>Contribution:</strong> Built the simulation stack and Streamlit dashboard.</p>
+            </div>
+            <ul class="project-tech"><li>Python</li><li>NumPy</li><li>SciPy</li><li>Plotly</li><li>PyVista</li><li>Streamlit</li></ul>
+            <div class="project-meta"><p class="project-status"><span class="status-indicator" aria-hidden="true"></span><strong>Status:</strong> Built — working dashboard.</p><p class="repo-pending">Repository: link pending</p></div>
+          </div>
+        </article>
+        <article class="project-card" data-status="in-development">
+          <div class="project-visual">
+            <img src="assets/images/verifiable-pipeline.svg" alt="Model artifacts moving through replay and verification toward a pending trust gate" />
+            <span class="project-scene-tag">Model trust</span>
+          </div>
+          <div class="project-body">
+            <div class="project-heading"><span class="project-index" aria-hidden="true">04</span><div><h2 class="project-title">OpenVerifiableLLM</h2><p class="project-subtitle">Independent model-release verification</p></div></div>
+            <p class="project-desc">An AOSSIE project for making model releases independently checkable through replay, artifact verification, and public trust gates.</p>
+            <div class="project-detail-grid">
+              <p class="project-problem"><strong>Problem:</strong> Model releases lack a clear public trail from source data to published weights.</p>
+              <p class="project-contribution"><strong>Contribution:</strong> Building the replay engine and artifact verifier.</p>
+            </div>
+            <ul class="project-tech"><li>Artifact verification</li><li>Two-phase replay</li><li>RunPod</li></ul>
+            <div class="project-meta"><p class="project-status"><span class="status-indicator" aria-hidden="true"></span><strong>Status:</strong> In development — public trust gates pending.</p><p class="repo-pending">Repository: link pending</p></div>
+          </div>
+        </article>
+        <article class="project-card" data-status="study">
+          <div class="project-visual">
+            <img src="assets/images/rag-pipeline.svg" alt="PDF pages flowing through retrieval steps to an AI assistant answer" />
+            <span class="project-scene-tag">Document AI</span>
+          </div>
+          <div class="project-body">
+            <div class="project-heading"><span class="project-index" aria-hidden="true">05</span><div><h2 class="project-title">AI PDF Chatbot</h2><p class="project-subtitle">LangChain + LangGraph + Supabase vector search</p></div></div>
+            <p class="project-desc">A RAG study covering PDF ingestion, chunking, embeddings, retrieval, and grounded LLM answers.</p>
+            <div class="project-detail-grid">
+              <p class="project-problem"><strong>Problem:</strong> Ground LLM answers in document content.</p>
+              <p class="project-contribution"><strong>Contribution:</strong> Studied and reproduced the RAG architecture.</p>
+            </div>
+            <ul class="project-tech"><li>LangChain</li><li>LangGraph</li><li>Supabase</li><li>Embeddings</li></ul>
+            <div class="project-meta"><p class="project-status"><span class="status-indicator" aria-hidden="true"></span><strong>Status:</strong> Study build — not actively maintained.</p><p class="repo-pending">Repository: link pending</p></div>
+          </div>
+        </article>
+      </div>
+      <div class="experiments"><h2 class="experiments-title">Experiments &amp; Concepts</h2><div class="experiment-grid"><article class="experiment-card" data-status="early"><h3>Life Simulator</h3><p>Expo/React Native mobile experiment — starter scaffold.</p><p class="experiment-status">Status: Early stage.</p></p><p class="experiment-status">Status: Concept.</p></article><article class="experiment-card" data-status="learning"><h3>Mini Google 1998</h3><p>Early-web search recreation.</p><p class="experiment-status">Status: Learning exercise.</p></article><article class="experiment-card" data-status="mini"><h3>Physics &amp; Python</h3><p>Small physics and animation experiments.</p><p class="experiment-status">Status: Mini experiments.</p></article></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><p class="footer-tagline">I DON'T JUST LEARN. I BUILD.</p><p class="footer-copy">© 2026 Vinay Shambuling Bichchali · Built with HTML, CSS, and  JavaScript.</p></footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top"><span class="back-to-top-arrow">↑</span></button>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

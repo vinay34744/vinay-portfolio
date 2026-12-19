@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">Double-wishbone suspension model</title>
+  <desc id="desc">A large illustrated wheel connects to upper and lower control arms, a coil spring, and a damper.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#a9e3ed"/>
+      <stop offset="1" stop-color="#f4eacb"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="520" cy="53" r="27" fill="#ffe89a"/>
+  <path d="M0 216q97-58 187-8t184-5q99-45 229-5v122H0Z" fill="#b5ec9a"/>
+  <path d="M0 254q128-29 269 2t331-11v75H0Z" fill="#65bd62"/>
+  <path d="M0 282h600v38H0Z" fill="#93613f"/>
+  <path d="M67 103h333l-5 29H68Z" fill="#704b42"/>
+  <path d="M88 96h289v11H88Z" fill="#20394c"/>
+  <g fill="#f5cb6b" stroke="#704b42" stroke-width="3">
+    <circle cx="112" cy="127" r="7"/><circle cx="151" cy="127" r="7"/>
+  </g>
+  <g fill="none" stroke="#20394c" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 133 390 163" stroke-width="13"/>
+    <path d="M120 231 390 210" stroke-width="15"/>
+    <path d="M390 157v59" stroke-width="18"/>
+    <path d="M390 162 390 122m0 87 7 28" stroke-width="8"/>
+  </g>
+  <g fill="#f5cb6b" stroke="#704b42" stroke-width="4">
+    <circle cx="120" cy="133" r="10"/><circle cx="120" cy="231" r="10"/>
+    <circle cx="390" cy="163" r="11"/><circle cx="390" cy="210" r="11"/>
+  </g>
+  <g fill="none" stroke="#e77a52" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m250 129 10 8-20 10 20 10-20 10 20 10-20 10 20 10" stroke-width="7"/>
+    <path d="M321 128v13l-8 8 16 9-16 9 16 9-16 9 10 9v18" stroke-width="5"/>
+  </g>
+  <path d="M318 119h8m-8 105h8" stroke="#704b42" stroke-linecap="round" stroke-width="7"/>
+  <g>
+    <circle cx="472" cy="188" r="73" fill="#20394c" stroke="#704b42" stroke-width="6"/>
+    <circle cx="472" cy="188" r="53" fill="#f4eacb" stroke="#278d91" stroke-width="9"/>
+    <circle cx="472" cy="188" r="23" fill="#f5cb6b" stroke="#704b42" stroke-width="5"/>
+    <circle cx="472" cy="188" r="8" fill="#704b42"/>
+    <g stroke="#278d91" stroke-linecap="round" stroke-width="6">
+      <path d="M472 143v22m0 46v22m45-45h-22m-46 0h-22m32-32 16 16m32 32 16 16m0-64-16 16m-32 32-16 16"/>
+    </g>
+  </g>
+  <path d="M54 270h496" stroke="#fff1d2" stroke-dasharray="20 18" stroke-linecap="round" stroke-width="5" opacity=".9"/>
+  <g fill="#fffdf6" stroke="#704b42" stroke-width="3">
+    <rect x="62" y="53" width="108" height="31" rx="15"/>
+  </g>
+  <text x="116" y="74" fill="#704b42" font-family="ui-rounded, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">LINKAGE LAB</text>
+  <circle cx="208" cy="75" r="5" fill="#e77a52"/><circle cx="229" cy="75" r="5" fill="#278d91"/>
+</svg>

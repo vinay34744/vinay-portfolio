@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">AstraTrack optical alignment</title>
+  <desc id="desc">A field terminal tracks a small UAV with a focused optical beam across a bright, hilly landscape.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#8edff1"/>
+      <stop offset="1" stop-color="#d8f3e5"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="1" y2="0">
+      <stop stop-color="#f8d76d" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#f5a85c" stop-opacity=".5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="502" cy="58" r="31" fill="#ffe89a"/>
+  <path d="M25 67c9-16 30-17 42-5 13-7 29 1 31 16H21c0-5 1-8 4-11Z" fill="#fffdf6" opacity=".8"/>
+  <path d="M0 205 92 134l58 46 92-94 86 91 87-61 185 102v68H0Z" fill="#9ccfa5"/>
+  <path d="M0 221q118-53 232-4t219-10q76-32 149 3v110H0Z" fill="#65bd62"/>
+  <path d="M0 262q130-21 260 0t340-4v62H0Z" fill="#93613f"/>
+  <path d="M0 281q155-15 306 4t294-1v36H0Z" fill="#70452f"/>
+  <path d="M346 115 442 91l-6 34-82 31Z" fill="url(#beam)"/>
+  <path d="M350 119q53-18 91-25" fill="none" stroke="#e77a52" stroke-dasharray="7 7" stroke-linecap="round" stroke-width="3"/>
+  <circle cx="444" cy="92" r="24" fill="none" stroke="#fffdf6" stroke-width="3"/>
+  <circle cx="444" cy="92" r="14" fill="none" stroke="#e77a52" stroke-dasharray="3 4" stroke-width="2"/>
+  <path d="M444 59v12m0 42v12m-33-33h12m42 0h12" stroke="#704b42" stroke-linecap="round" stroke-width="3"/>
+  <g stroke="#704b42" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m422 79-31-13m61 13 31-13m-61 28-29 12m59-12 30 12" fill="none" stroke-width="6"/>
+    <path d="M411 79h-12m83 0h12m-94 27h-12m94 0h12" fill="none" stroke-width="4"/>
+    <path d="M416 82q27-12 55 0l-7 15h-41Z" fill="#fffdf6" stroke-width="3"/>
+    <path d="m435 96-9 10 18-3 13 3-9-10" fill="#e77a52" stroke-width="2.5"/>
+    <circle cx="439" cy="87" r="4" fill="#278d91" stroke="none"/>
+  </g>
+  <g stroke="#704b42" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M144 218v31m38-31v31m-57 0h77" fill="none" stroke-width="7"/>
+    <path d="m137 249-8 8m52-8 8 8" fill="none" stroke-width="4"/>
+    <path d="M115 154q0-9 10-9h64q10 0 10 9v49h-84Z" fill="#278d91" stroke-width="4"/>
+    <path d="M125 154h44l-13 18h-31Z" fill="#4ab7bd" stroke-width="3"/>
+    <rect x="134" y="185" width="47" height="19" rx="8" fill="#20394c" stroke-width="3"/>
+    <circle cx="181" cy="194" r="13" fill="#f3c35f" stroke-width="3"/>
+    <circle cx="184" cy="194" r="6" fill="#20394c" stroke="none"/>
+    <path d="M108 208h99l-7 13h-85Z" fill="#e77a52" stroke-width="3"/>
+    <circle cx="122" cy="222" r="5" fill="#fff1d2" stroke-width="2"/>
+    <circle cx="191" cy="222" r="5" fill="#fff1d2" stroke-width="2"/>
+  </g>
+  <path d="M212 198q55-20 112-44" fill="none" stroke="#fffdf6" stroke-dasharray="3 7" stroke-linecap="round" stroke-width="3" opacity=".9"/>
+  <g fill="#fffdf6" opacity=".85">
+    <circle cx="277" cy="177" r="4"/><circle cx="312" cy="161" r="3"/><circle cx="347" cy="148" r="2.5"/>
+  </g>
+  <g stroke="#704b42" stroke-linecap="round" stroke-width="4">
+    <path d="M530 220v-33m0 0-13 12m13-12 13 12"/>
+    <path d="M514 220q16-10 32 0m-37 8q21-13 42 0"/>
+  </g>
+  <circle cx="63" cy="235" r="4" fill="#f5cb6b"/><circle cx="81" cy="249" r="3" fill="#fff1d2"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 420" role="img" aria-labelledby="title desc">
+  <title id="title">Momentum AI execution command center</title>
+  <desc id="desc">A planning workshop displays a four-step plan, execute, analyze, adapt loop.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff0cb"/><stop offset="1" stop-color="#e9b879"/></linearGradient>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#dcf3df"/><stop offset="1" stop-color="#a7d7c6"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#425766" flood-opacity=".22"/></filter>
+  </defs>
+  <ellipse cx="130" cy="397" rx="112" ry="15" fill="#52766e" opacity=".22"/>
+  <path d="M29 365q101-23 202 0v32H29Z" fill="#739e71"/>
+  <path d="M42 356V176q0-13 13-13h150q13 0 13 13v180Z" fill="url(#wall)" stroke="#745c53" stroke-width="7" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M32 179 130 91l98 88Z" fill="#df785a" stroke="#745c53" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M70 198h120v109H70z" fill="url(#screen)" stroke="#526e77" stroke-width="6" rx="8"/>
+  <path d="M82 216h35v35H82zM125 216h53v8h-53zm0 15h43v7h-43zm0 12h34v7h-34z" fill="#fff8e6"/>
+  <path d="M85 269h28v26H85z" fill="#f0c66c"/><path d="m91 283 7-7 8 8" fill="none" stroke="#fff8e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M125 273h50m-50 13h40" stroke="#5b9c83" stroke-width="6" stroke-linecap="round"/>
+  <path d="M77 337h106" stroke="#7b5d4f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M103 356v-19h54v19" fill="#bf825b" stroke="#745c53" stroke-width="5"/>
+  <path d="M91 125h78" stroke="#fff1c1" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="80" cy="138" r="8" fill="#f8d783"/><circle cx="180" cy="138" r="8" fill="#f8d783"/>
+  <g font-family="system-ui,sans-serif" font-size="9" font-weight="900" text-anchor="middle">
+    <rect x="34" y="80" width="47" height="22" rx="11" fill="#fff8e5" stroke="#795b4e" stroke-width="3"/><text x="57" y="95" fill="#496d72">PLAN</text>
+    <rect x="83" y="61" width="57" height="22" rx="11" fill="#fff8e5" stroke="#795b4e" stroke-width="3"/><text x="111" y="76" fill="#496d72">EXECUTE</text>
+    <rect x="143" y="61" width="67" height="22" rx="11" fill="#fff8e5" stroke="#795b4e" stroke-width="3"/><text x="176" y="76" fill="#496d72">ANALYZE</text>
+    <rect x="190" y="82" width="53" height="22" rx="11" fill="#fff8e5" stroke="#795b4e" stroke-width="3"/><text x="216" y="97" fill="#496d72">ADAPT</text>
+  </g>
+  <path d="M35 374q-15-25 0-47 15 22 0 47m-11-24-13-13m24 13 13-14M225 374q-15-25 0-47 15 22 0 47m-11-24-13-13m24 13 13-14" fill="none" stroke="#438d67" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="130" cy="319" r="5" fill="#f7db8f"/>
+</svg>

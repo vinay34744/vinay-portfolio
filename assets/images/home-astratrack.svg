@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 420" role="img" aria-labelledby="title desc">
+  <title id="title">AstraTrack optical tracking station</title>
+  <desc id="desc">A small research station aligns an optical beam with a satellite.</desc>
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#b8f1e8"/><stop offset="1" stop-color="#5ab5bd"/></linearGradient>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#fff5d6"/><stop offset="1" stop-color="#e7bc82"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#425766" flood-opacity=".22"/></filter>
+  </defs>
+  <ellipse cx="130" cy="397" rx="112" ry="15" fill="#52766e" opacity=".22"/>
+  <path d="M32 366q98-23 196 0v31H32Z" fill="#739e71"/>
+  <path d="M47 354V222q0-12 12-12h142q12 0 12 12v132Z" fill="url(#wall)" stroke="#745c53" stroke-width="7" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="M38 224q92-112 184 0Z" fill="#e98662" stroke="#745c53" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M66 222q64-78 128 0Z" fill="url(#glass)" stroke="#526d78" stroke-width="5"/>
+  <path d="M130 151v70M79 200l51 21 51-21" fill="none" stroke="#eaf9e7" stroke-width="5" opacity=".85"/>
+  <path d="M76 267h34v46H76zM150 267h34v46h-34z" fill="#72c4c7" stroke="#536f79" stroke-width="5"/>
+  <path d="M82 274h22m-22 8h22m-22 8h22m-22 8h22m56-24h22m-22 8h22m-22 8h22m-22 8h22" stroke="#eaf8dd" stroke-width="3" opacity=".8"/>
+  <path d="M113 354v-46q0-15 17-15t17 15v46Z" fill="#aa7158" stroke="#745c53" stroke-width="5"/>
+  <circle cx="158" cy="329" r="5" fill="#ffe59c"/>
+  <path d="M132 167 190 96" stroke="#526b79" stroke-width="10" stroke-linecap="round"/>
+  <path d="m178 105 27-32 19 15-26 31Z" fill="#e9f1dc" stroke="#526b79" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m205 74 9-17 16 6-4 18m-23-3-15-9 5-15 17 4" fill="#f2bc5d" stroke="#526b79" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M206 103 236 77" stroke="#fff1a7" stroke-width="4" stroke-dasharray="7 7" opacity=".95"/>
+  <circle cx="238" cy="76" r="6" fill="#fff1a7"/>
+  <path d="M54 358h150" stroke="#d7a977" stroke-width="8" stroke-linecap="round"/>
+  <path d="M37 376q-14-23 0-43 14 20 0 43m-11-22-13-12m24 12 13-13M224 376q-14-23 0-43 14 20 0 43m-11-22-13-12m24 12 13-13" fill="none" stroke="#438d67" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="64" cy="241" r="5" fill="#ffe28d"/><circle cx="196" cy="241" r="5" fill="#ffe28d"/>
+</svg>

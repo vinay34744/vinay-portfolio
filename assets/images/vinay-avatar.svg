@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="220" viewBox="0 0 150 220" role="img" aria-label="Vinay's illustrated avatar in a teal hoodie and backpack" >
+            <defs>
+              <linearGradient id="about-avatar-skin" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#dfa17e" />
+                <stop offset=".52" stop-color="#bd7958" />
+                <stop offset="1" stop-color="#a9624c" />
+              </linearGradient>
+              <linearGradient id="about-avatar-hair" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#3d3944" />
+                <stop offset=".48" stop-color="#272a35" />
+                <stop offset="1" stop-color="#171a24" />
+              </linearGradient>
+            </defs>
+            <g class="avatar-facing">
+              <ellipse cx="78" cy="215" rx="43" ry="5" fill="#263f53" opacity=".16" />
+              <g class="avatar-backpack">
+                <path d="M37 99q-9 3-9 14v34q1 10 10 11h17q9-2 9-11v-37q-1-10-9-12Z" fill="#e77a52" stroke="#754c43" stroke-width="3.5" stroke-linejoin="round" />
+                <path d="M31 119q15-8 31 0v22q-16-7-31 0Z" fill="#d96850" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M37 125h18m-18 7h18" stroke="#f8e6ba" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M49 98q9 6 11 21m-16-21q-9 6-11 20" fill="none" stroke="#f3c477" stroke-width="4" stroke-linecap="round" />
+              </g>
+              <g class="avatar-legs">
+                <path d="M54 148q22 5 47 0l-2 16q-21 7-44 0Z" fill="#46546b" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round" />
+                <g class="leg-swing leg-left">
+                  <path d="M55 158q11-7 24 0l-5 26q-9 6-20-1Z" fill="#344b67" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round" />
+                  <path d="m58 162 15 4m-13 5 13 3" fill="none" stroke="#637189" stroke-width="2" stroke-linecap="round" opacity=".8" />
+                  <g class="knee knee-left">
+                    <path d="M54 180q10 7 21 1l-5 25q-8 6-15 0Z" fill="#31465f" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="m57 187 13 4" stroke="#66758c" stroke-width="2" stroke-linecap="round" />
+                    <g class="foot foot-left">
+                      <path d="M54 201q8 4 16 0l8 8q5 6-3 9H42q-5-2 1-9Z" fill="#fff2d6" stroke="#344b5c" stroke-width="3.5" stroke-linejoin="round" />
+                      <path d="M44 215h32" stroke="#e37c58" stroke-width="3" stroke-linecap="round" />
+                      <path d="M61 207h9" stroke="#718493" stroke-width="2" stroke-linecap="round" />
+                    </g>
+                  </g>
+                </g>
+                <g class="leg-swing leg-right">
+                  <path d="M79 158q12-7 24 0l2 27q-11 6-21 0Z" fill="#3c506d" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round" />
+                  <path d="m84 163 14 4m-13 5 14 3" fill="none" stroke="#637189" stroke-width="2" stroke-linecap="round" opacity=".8" />
+                  <g class="knee knee-right">
+                    <path d="M83 181q10 6 21 0l5 25q-8 7-16 1Z" fill="#31465f" stroke="#263f53" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="m88 189 14 3" stroke="#66758c" stroke-width="2" stroke-linecap="round" />
+                    <g class="foot foot-right">
+                      <path d="M94 202q8 4 15 0l8 8q4 6-4 8H84q-5-3 2-9Z" fill="#fff2d6" stroke="#344b5c" stroke-width="3.5" stroke-linejoin="round" />
+                      <path d="M86 215h32" stroke="#e37c58" stroke-width="3" stroke-linecap="round" />
+                      <path d="M102 208h9" stroke="#718493" stroke-width="2" stroke-linecap="round" />
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <g class="avatar-arms">
+                <g class="arm-swing arm-left">
+                  <path d="M53 100q-9-4-14 5l-7 25q-2 9 7 12l10-25Z" fill="#278d91" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round" />
+                  <g class="forearm forearm-left">
+                    <path d="M35 135q7 2 13-1l-3 20q-2 8-10 7-7-2-5-9Z" fill="#278d91" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M33 153q4-6 10-1l2 7q-2 7-8 6-6-2-4-12Z" fill="#bd7958" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round" />
+                    <path d="m39 157 2 4" stroke="#e8aa84" stroke-width="2" stroke-linecap="round" />
+                  </g>
+                </g>
+                <g class="arm-swing arm-right">
+                  <path d="M103 100q10-4 15 5l8 25q2 9-7 12l-11-25Z" fill="#278d91" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round" />
+                  <g class="forearm forearm-right">
+                    <path d="M125 135q-7 2-13-1l3 20q2 8 10 7 7-2 5-9Z" fill="#278d91" stroke="#174c58" stroke-width="3.5" stroke-linejoin="round" />
+                    <path d="M127 153q-4-6-10-1l-2 7q2 7 8 6 6-2 4-12Z" fill="#bd7958" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round" />
+                    <path d="m121 157-2 4" stroke="#e8aa84" stroke-width="2" stroke-linecap="round" />
+                  </g>
+                </g>
+              </g>
+              <g class="avatar-torso">
+                <path d="M53 94q20-13 47-5 11 4 16 15l-4 49q-27 9-64 0l-4-43q0-11 9-16Z" fill="#278d91" stroke="#174c58" stroke-width="4" stroke-linejoin="round" />
+                <path d="M82 78q9 5 19 0v17q-9 7-19 0Z" fill="url(#about-avatar-skin)" stroke="#754c43" stroke-width="2.2" stroke-linejoin="round" />
+                <path d="M67 91q12 13 25 1l8 11q-15 16-39 0Z" fill="#176f78" stroke="#174c58" stroke-width="3" stroke-linejoin="round" />
+                <path d="M70 101q7 7 15 0m-6 8v39" fill="none" stroke="#c4e7d8" stroke-width="3" stroke-linecap="round" />
+                <path d="M65 120q10-8 20 0l-2 4H66Z" fill="#f3ca75" opacity=".9" />
+                <path d="M57 137q19-7 39 0l5 12q-25 8-49 0Z" fill="#176f78" stroke="#174c58" stroke-width="3" stroke-linejoin="round" />
+                <path d="M62 142h28m-21 5h14" fill="none" stroke="#7ed0c1" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M53 107q-4 12 1 23m51-22q5 12 1 24" fill="none" stroke="#56a8a7" stroke-width="3" stroke-linecap="round" />
+                <path d="M55 154q23 7 54 0" fill="none" stroke="#f4d395" stroke-width="3" stroke-linecap="round" />
+              </g>
+              <g class="avatar-head">
+                <path d="M63 57q-7-25 3-41Q75 1 94 2q20 0 31 16 10 15 4 40l-5 18q-6 8-15 9l-4-20H78l-3 21q-10-2-15-11Z" fill="url(#about-avatar-hair)" stroke="#1b2631" stroke-width="3" stroke-linejoin="round" />
+                <path d="M64 53q-7-4-9 4 0 10 10 13l5-3m50-14q8-4 10 4 0 10-11 13l-5-3Z" fill="url(#about-avatar-skin)" stroke="#754c43" stroke-width="2.5" stroke-linejoin="round" />
+                <path d="M63 57q1-5 6-4m50 0q5-1 6 4" fill="none" stroke="#a96049" stroke-width="2" stroke-linecap="round" />
+                <path d="M91 20c-17 0-27 12-28 29-1 13 3 25 10 33 5 6 11 9 19 9 8 0 15-3 20-9 7-8 10-20 9-33-1-17-12-29-30-29Z" fill="url(#about-avatar-skin)" stroke="#754c43" stroke-width="2.8" stroke-linejoin="round" />
+                <path d="M65 58q2 15 8 22m46-22q-2 15-8 22" fill="none" stroke="#a9614b" stroke-width="2" stroke-linecap="round" opacity=".58" />
+                <path d="M74 68q6 4 11 1m13 1q6 3 11-1" fill="none" stroke="#d88a6b" stroke-width="3.5" stroke-linecap="round" opacity=".48" />
+                <path d="M64 43Q63 23 78 12 90 3 105 8q18 5 22 26-9-10-20-11-11-1-20 7-10 10-23 13Z" fill="url(#about-avatar-hair)" stroke="#1b2631" stroke-width="3" stroke-linejoin="round" />
+                <path d="M67 43q12-5 19-16 10-13 25-10 8 1 14 7-11-5-20-1-9 3-15 12-8 10-22 13Z" fill="#34313c" stroke="#1b2631" stroke-width="2.3" stroke-linejoin="round" />
+                <path d="M71 29q9-13 21-15m15-1q9 2 15 9" fill="none" stroke="#68616a" stroke-width="2.4" stroke-linecap="round" opacity=".72" />
+                <path d="M75 48q5-4 11-1m15 0q5-3 11 1" fill="none" stroke="#29252e" stroke-width="3.5" stroke-linecap="round" />
+                <g class="avatar-eyes">
+                  <ellipse cx="80" cy="57" rx="5.2" ry="6.3" fill="#fffaf0" stroke="#754c43" stroke-width="1.2" />
+                  <ellipse cx="104" cy="57" rx="5.2" ry="6.3" fill="#fffaf0" stroke="#754c43" stroke-width="1.2" />
+                  <ellipse cx="81" cy="58" rx="3.1" ry="4.1" fill="#293642" />
+                  <ellipse cx="103" cy="58" rx="3.1" ry="4.1" fill="#293642" />
+                  <circle cx="82" cy="56.5" r="1.35" fill="#fff" /><circle cx="104" cy="56.5" r="1.35" fill="#fff" />
+                </g>
+                <path d="M92 59q-1 5-4 9 1 2 5 2" fill="none" stroke="#965b48" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M87 71q5 3 9 0" fill="none" stroke="#a96c55" stroke-width="1.5" stroke-linecap="round" opacity=".72" />
+                <path d="M83 77q9 7 18 0-2 9-9 9-7 0-9-9Z" fill="#8f4e48" />
+                <path d="M86 78q6 3 12 0" fill="none" stroke="#fff1df" stroke-width="2" stroke-linecap="round" />
+                <path d="M69 70q5 3 9 1m24 0q5 2 9-1" fill="none" stroke="#d88a6b" stroke-width="3.3" stroke-linecap="round" opacity=".72" />
+              </g>
+            </g>
+          </svg>

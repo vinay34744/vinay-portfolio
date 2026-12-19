@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">Document-grounded AI question answering</title>
+  <desc id="desc">PDF pages are split into searchable pieces, retrieved from a vector store, and used to ground an assistant's answer.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#92dff0"/>
+      <stop offset="1" stop-color="#e4f2d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="519" cy="50" r="28" fill="#ffe89a"/>
+  <path d="M0 217q110-63 226-13t200-7q94-40 174 7v116H0Z" fill="#b5ec9a"/>
+  <path d="M0 256q130-30 262 2t338-12v74H0Z" fill="#65bd62"/>
+  <path d="M0 285q155-15 310 2t290-1v34H0Z" fill="#93613f"/>
+  <path d="M147 147h69m76 0h62m77 0h49" fill="none" stroke="#fffdf6" stroke-dasharray="6 8" stroke-linecap="round" stroke-width="8"/>
+  <path d="m204 135 17 12-17 12m138-24 17 12-17 12m116-24 17 12-17 12" fill="none" stroke="#278d91" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <g transform="translate(34 79)">
+    <path d="M18 10h72l24 24v111H18Z" fill="#fffdf6" stroke="#704b42" stroke-linejoin="round" stroke-width="4"/>
+    <path d="M90 10v25h24" fill="#f3c35f" stroke="#704b42" stroke-linejoin="round" stroke-width="4"/>
+    <path d="M36 58h57m-57 14h57m-57 14h44" stroke="#c8b99a" stroke-linecap="round" stroke-width="5"/>
+    <rect x="34" y="101" width="62" height="20" rx="8" fill="#fce2cf"/>
+    <text x="65" y="115" fill="#8e3f2a" font-family="ui-rounded, Arial, sans-serif" font-size="11" font-weight="900" text-anchor="middle">PDF</text>
+  </g>
+  <g transform="translate(192 102)">
+    <rect x="0" y="0" width="57" height="30" rx="8" fill="#fff1d2" stroke="#704b42" stroke-width="3"/>
+    <rect x="0" y="40" width="57" height="30" rx="8" fill="#e3f5f2" stroke="#704b42" stroke-width="3"/>
+    <rect x="0" y="80" width="57" height="30" rx="8" fill="#fce2cf" stroke="#704b42" stroke-width="3"/>
+    <path d="M13 11h30m-30 10h22m-22 30h30m-30 10h22m-22 30h30m-30 10h22" stroke="#b7a688" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <g transform="translate(355 86)">
+    <ellipse cx="46" cy="17" rx="43" ry="15" fill="#fffdf6" stroke="#704b42" stroke-width="4"/>
+    <path d="M3 17v88c0 9 19 17 43 17s43-8 43-17V17" fill="#cfeee5" stroke="#704b42" stroke-width="4"/>
+    <path d="M3 47c0 9 19 16 43 16s43-7 43-16m-86 29c0 9 19 16 43 16s43-7 43-16" fill="none" stroke="#278d91" stroke-width="4"/>
+    <ellipse cx="46" cy="17" rx="25" ry="8" fill="#e3f5f2"/>
+  </g>
+  <g transform="translate(490 91)">
+    <path d="M0 16q0-12 13-12h70q13 0 13 12v52q0 12-13 12H39L18 99V80h-5Q0 80 0 68Z" fill="#fffdf6" stroke="#704b42" stroke-linejoin="round" stroke-width="4"/>
+    <circle cx="29" cy="39" r="5" fill="#e77a52"/>
+    <circle cx="49" cy="39" r="5" fill="#f3c35f"/>
+    <circle cx="69" cy="39" r="5" fill="#278d91"/>
+    <path d="M24 57h42" stroke="#a9d8c8" stroke-linecap="round" stroke-width="5"/>
+    <path d="M66 103q17 7 22 22m-35-16q-8 5-10 14" fill="none" stroke="#704b42" stroke-linecap="round" stroke-width="4"/>
+  </g>
+  <g fill="#704b42" font-family="ui-rounded, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">
+    <text x="90" y="245">DOCUMENT</text><text x="220" y="245">CHUNKS</text>
+    <text x="401" y="245">RETRIEVAL</text><text x="540" y="245">ANSWER</text>
+  </g>
+  <path d="M57 269h492" stroke="#fff1d2" stroke-dasharray="16 14" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="150" cy="63" r="4" fill="#fffdf6"/><circle cx="277" cy="76" r="5" fill="#f5cb6b"/>
+</svg>

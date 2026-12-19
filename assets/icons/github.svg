@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Git branch icon">
+  <!-- repo node -->
+  <circle cx="6" cy="6" r="3" fill="#3ec1d0"/>
+  <!-- branch node -->
+  <circle cx="18" cy="18" r="3" fill="#3ec1d0"/>
+  <!-- branch line -->
+  <path d="M6 6 L12 12 L18 18" fill="none" stroke="#6ea8fe" stroke-width="1.5"/>
+</svg>

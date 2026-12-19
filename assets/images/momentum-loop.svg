@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-labelledby="title desc">
+  <title id="title">Momentum AI execution cycle</title>
+  <desc id="desc">Four connected stages move a task from planning through execution and analysis to a fresh plan.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#9be3ee"/>
+      <stop offset="1" stop-color="#e6f4d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" fill="url(#sky)"/>
+  <circle cx="514" cy="55" r="27" fill="#ffe89a"/>
+  <path d="M0 218q120-67 227-15t198-5q92-41 175 10v112H0Z" fill="#b5ec9a"/>
+  <path d="M0 253q124-31 241 2t359-13v78H0Z" fill="#65bd62"/>
+  <path d="M0 283q180-18 326 5t274-2v32H0Z" fill="#93613f"/>
+  <path d="M53 145q58-83 145-38t146-1q76-42 159 14" fill="none" stroke="#fffdf6" stroke-dasharray="5 9" stroke-linecap="round" stroke-width="8" opacity=".85"/>
+  <path d="M97 105q31-31 72-20m173-2q38-19 73 4m28 74q-19 31-53 42m-184 12q-48 12-82-19" fill="none" stroke="#278d91" stroke-linecap="round" stroke-width="4"/>
+  <path d="m163 77 13 8-14 7m242-3 10 13-16 1m-47 99-15 1 5-15m-216-4-1-15 15 6" fill="#278d91"/>
+  <rect x="54" y="53" width="492" height="154" rx="24" fill="#fffdf6" stroke="#704b42" stroke-width="4"/>
+  <path d="M177 73v114m123-114v114m123-114v114" stroke="#e8dcc1" stroke-width="2"/>
+  <g font-family="ui-rounded, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="middle" fill="#20394c">
+    <text x="115" y="174">PLAN</text><text x="238" y="174">EXECUTE</text>
+    <text x="361" y="174">ANALYZE</text><text x="484" y="174">ADAPT</text>
+  </g>
+  <g>
+    <circle cx="115" cy="113" r="29" fill="#fff1d2" stroke="#704b42" stroke-width="3"/>
+    <path d="M104 99h18v27h-18zm4 7h10m-10 6h10m-10 6h6" fill="none" stroke="#b65335" stroke-linecap="round" stroke-width="3"/>
+    <circle cx="238" cy="113" r="29" fill="#e3f5f2" stroke="#704b42" stroke-width="3"/>
+    <path d="m227 114 8 8 15-18" fill="none" stroke="#278d91" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <circle cx="361" cy="113" r="29" fill="#eff8d9" stroke="#704b42" stroke-width="3"/>
+    <path d="M348 125v-11m9 11v-21m9 21v-16" stroke="#65bd62" stroke-linecap="round" stroke-width="5"/>
+    <circle cx="484" cy="113" r="29" fill="#fce2cf" stroke="#704b42" stroke-width="3"/>
+    <path d="M495 106a14 14 0 0 0-24 3m-1 11a14 14 0 0 0 24-3m0-11v8h-8m-16 6v-8h8" fill="none" stroke="#e77a52" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </g>
+  <g fill="#fffdf6" stroke="#704b42" stroke-width="3">
+    <rect x="77" y="223" width="90" height="35" rx="10" transform="rotate(-5 77 223)"/>
+    <rect x="420" y="226" width="102" height="34" rx="10" transform="rotate(5 420 226)"/>
+  </g>
+  <path d="m92 241 6 6 11-13m323 5 6 6 11-13" fill="none" stroke="#278d91" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M266 229q16-19 34 0m-26 10q8-10 16 0" fill="none" stroke="#704b42" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="280" cy="225" r="6" fill="#e77a52"/>
+</svg>
