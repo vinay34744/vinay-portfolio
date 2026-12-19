@@ -347,12 +347,6 @@ I'm open to collaboration, technical discussions, learning opportunities, and pr
 
 - **GitHub:** [vinay34744](https://github.com/vinay34744)
 - **Email:** vinaybichali997@gmail.com
-- **X / Twitter:** Available through the portfolio Contact page.
-- **Instagram:** Available through the portfolio Contact page.
-- **YouTube:** Available through the portfolio Contact page.
-- **LinkedIn:** Available through the portfolio Contact page.
-- **Codeforces:** Available through the portfolio Programming page.
-- **CodeChef:** Available through the portfolio Programming page.
 
 ---
 
