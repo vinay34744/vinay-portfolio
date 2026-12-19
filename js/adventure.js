@@ -133,6 +133,7 @@
   const world = document.getElementById("world-art");
   const avatar = document.getElementById("avatar");
   const title = document.getElementById("intro-title");
+  const startLabel = document.getElementById("start-here-label");
   const panel = document.getElementById("chapter-panel");
   const progressBar = document.getElementById("journey-progress");
   const chapterButtons = [...document.querySelectorAll("[data-chapter]")];
@@ -246,6 +247,7 @@
     viewportWidth = (stage.clientWidth / stage.clientHeight) * 900;
     viewportWidth = Math.max(320, Math.min(viewportWidth, 1900));
     world.setAttribute("viewBox", `0 0 ${viewportWidth} 900`);
+    startLabel.setAttribute("x", stage.clientWidth <= 620 ? "10" : "140");
     lastCameraX = undefined;
     lastCameraAt = performance.now();
     gaitSpeed = 0;
