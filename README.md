@@ -1,80 +1,361 @@
 # Vinay Shambuling Bichchali — AI Engineering Portfolio
 
-A static, no-dependency portfolio built with **HTML, CSS, SVG, and vanilla JavaScript**. The home page is an illustrated side-scrolling career adventure; the About, Skills, Projects, Journey, Programming, and Contact pages are available.
+An interactive, illustrated personal portfolio showcasing my journey in AI Engineering, software development, programming, and engineering simulations.
 
-## Home page interaction
+Built using **HTML5, CSS3, SVG, and Vanilla JavaScript** with no framework or build-step dependencies.
 
-- Normal vertical scrolling maps to one clamped horizontal camera journey through four original SVG environments: introduction, underwater skills, project city, and contact finale.
-- Keyboard arrows, chapter shortcuts, and large Previous / Next controls change the same journey progress.
-- Project details appear as the project landmarks are encountered. **Read resume** opens the standalone, accessible [`resume.html`](resume.html) page with the profile, qualitative skills, project statuses, education, learning journey, and real contact links. Its print stylesheet supports the browser's native **Print / Save as PDF** workflow; the text résumé remains available as a direct download.
-- The **Programming** page combines live Codeforces profile, submission, rating-history, and upcoming-contest data with CodeChef profile, rating, rated-contest, and daily-activity data. Both refresh every five minutes while visible and report API errors independently. CodeChef data comes from a public third-party API; its official profile remains linked as a fallback.
-- **Download text résumé** provides a plain-text version. No prebuilt PDF is supplied; **Print / Save as PDF** opens the browser's native print dialog so visitors can save the print-optimized résumé as a PDF.
-- The illustrated character and colors are original defaults in `js/adventure.js`; no portrait photo was supplied. Content and visual values live together in the `portfolio` configuration object.
-- Reduced-motion preferences disable the walk, swim, jump, and smooth-scroll effects. The readable version and all sections remain available.
+The homepage features an illustrated side-scrolling adventure, while dedicated pages showcase my background, technical skills, projects, learning journey, programming activity, and contact information.
 
-## Structure
+---
 
-```
+## Overview
+
+This portfolio is designed to combine creative storytelling with a practical technical showcase.
+
+- **Interactive homepage:** A side-scrolling career adventure controlled by normal scrolling, keyboard shortcuts, and navigation controls.
+- **Dedicated pages:** About, Skills, Projects, Journey, Programming, Contact, and Resume.
+- **Live programming data:** Codeforces and CodeChef profile and activity information.
+- **Accessible résumé:** A standalone, readable résumé with print-friendly styling and text download.
+- **Responsive design:** Layouts adapt to desktop, tablet, and mobile screens.
+- **Reduced-motion support:** Animations respect the visitor's motion preferences.
+
+## Homepage Experience
+
+The homepage transforms a traditional portfolio into an illustrated journey through four original SVG environments:
+
+1. **Introduction:** Introduces me and establishes the portfolio's visual identity.
+2. **Underwater Skills:** Represents my technical interests and growing skill set.
+3. **Project City:** Showcases projects and engineering experiments through illustrated landmarks.
+4. **Contact Finale:** Provides a destination for visitors to connect with me.
+
+### Navigation and Interaction
+
+- Normal vertical scrolling controls a clamped horizontal camera journey.
+- Keyboard arrow keys navigate through the environment.
+- Chapter shortcuts provide direct navigation between sections.
+- Previous and Next controls adjust the same journey progress.
+- Project details appear as their corresponding landmarks are encountered.
+- The **Read Resume** link opens the standalone `resume.html` page.
+
+The illustrated character, environments, and visual elements are implemented using original SVG artwork.
+
+## Portfolio Pages
+
+| Page | Description |
+|---|---|
+| Home | Illustrated side-scrolling career adventure. |
+| About | Personal background, learning interests, and engineering approach. |
+| Skills | Interactive skill constellation and categorized technical skills. |
+| Projects | Projects, experiments, concepts, and their development status. |
+| Journey | Verified milestones and future aspirations. |
+| Programming | Codeforces and CodeChef profiles and activity dashboard. |
+| Contact | Social profiles and contact information. |
+| Resume | Standalone professional résumé with print and download support. |
+
+## Projects and Engineering Work
+
+The portfolio showcases the following projects and experiments.
+
+### 1. AstraTrack
+
+**Status:** Built
+
+An AI-based virtual camera tracking simulation for coarse alignment of mobile Free Space Optical Communication (FSOC) terminals.
+
+- Pure TypeScript simulation.
+- Kalman filter-based tracking.
+- Servo slew-rate modelling.
+- Tracking status machine.
+- Eight-phase stress testing.
+
+A software simulation project; it does not represent a physical optical communication hardware implementation.
+
+Public repository: Not currently available.
+
+### 2. Momentum AI
+
+**Status:** Built
+
+An execution-focused productivity application based on the principle **"Execution Over Intention."**
+
+- Execution engine.
+- Vanilla JavaScript.
+- LocalStorage-based persistence.
+- Progressive Web App (PWA) functionality.
+
+### 3. Suspension Dynamics
+
+**Status:** Built
+
+A mechanical engineering simulation focused on double-wishbone suspension dynamics.
+
+**Technologies:**
+- Python
+- NumPy
+- SciPy
+- Plotly
+- PyVista
+- Streamlit
+
+Includes a working interactive simulation dashboard.
+
+### 4. OpenVerifiableLLM
+
+**Status:** In Development
+
+A model-verification pipeline exploring reliability and verification mechanisms for LLM-based systems.
+
+Production and trust gates are still pending.
+
+### 5. AI PDF Chatbot — RAG Study
+
+**Status:** Study Project
+
+A retrieval-augmented generation (RAG) learning project exploring PDF-based question answering.
+
+**Technologies and references:**
+- LangChain
+- LangGraph
+- Supabase
+
+Based on a study/template reference and not actively maintained.
+
+### Additional Experiments and Concepts
+
+- **Life Simulator:** Early-stage experiment.
+- **Vrudhashrama Trust:** Concept project.
+- **Mini Google 1998:** Search-engine learning experiment.
+- **Physics/Python Mini:** Physics and programming experiments.
+
+These are presented separately from completed projects to distinguish concepts and experiments from established builds.
+
+## Technical Skills
+
+Skills are organized into five categories.
+
+| Category | Technologies and Areas |
+|---|---|
+| Programming | Python, JavaScript, HTML/CSS |
+| Frontend | HTML5, CSS3, Vanilla JavaScript, React, Vite, Tailwind CSS, Next.js, Expo/React Native |
+| AI / ML | RAG Architecture, LLM Orchestration, Embeddings, Vector Search, Model Verification, Local LLMs |
+| Tools | Git, GitHub, Python venv, Streamlit, Vite, Supabase, Ollama |
+| Engineering | Multibody Dynamics, Numerical Simulation, Engineering Modelling |
+
+Skill labels communicate current learning and practical experience through categories such as:
+
+- Building
+- Practicing
+- Learning
+- Exploring
+
+These labels are intended to reflect current ability honestly rather than imply professional expertise.
+
+## Programming Dashboard
+
+The Programming page combines live profile and activity information from Codeforces and CodeChef.
+
+### Codeforces
+
+Displays:
+- Profile information.
+- Submission activity.
+- Rating history.
+- Upcoming contests.
+
+### CodeChef
+
+Displays:
+- Profile information.
+- Rating.
+- Rated contest activity.
+- Daily activity information.
+
+### Data Updates
+
+- Both programming profiles refresh every five minutes while the page is visible.
+- API errors are handled independently.
+- CodeChef information uses a public third-party API.
+- The official CodeChef profile remains available as a fallback.
+
+## Résumé
+
+The standalone `resume.html` page provides a readable overview of my profile.
+
+It includes:
+- Personal profile.
+- Education.
+- Technical skills.
+- Projects and their development statuses.
+- Learning journey.
+- Contact information.
+
+### Download and Printing
+
+Two résumé options are available:
+
+1. **Download Text Résumé:** Downloads the plain-text résumé from `assets/vinay-shambuling-bichchali-resume.txt`.
+2. **Print / Save as PDF:** Opens the browser's native print dialog using the résumé's print-optimized stylesheet.
+
+No prebuilt PDF is included. Visitors can use the browser's native **Save as PDF** option to generate one.
+
+## Project Structure
+
+```text
 portfolio/
-├── index.html          # Illustrated adventure
-├── resume.html         # Interactive, print-ready standalone résumé
-├── about.html          # About page
-├── skills.html         # Skills page
-├── projects.html       # Projects and experiments page
-├── journey.html        # Journey and aspirations page
-├── contact.html        # Contact page
-├── codeforces.html     # Combined Programming activity page (Codeforces + CodeChef)
-├── assets/vinay-shambuling-bichchali-resume.txt # Downloadable text résumé
-├── assets/images/vinay-avatar.svg # Reused portfolio character illustration
-├── css/adventure.css   # Adventure, shared navigation, responsive layout, reduced-motion
-├── css/resume.css      # Résumé layout, responsive design, dark theme, print styling
-├── js/adventure.js     # Portfolio configuration, SVG camera, keyboard/touch controls
-├── js/resume.js        # Résumé section tracking, reveal, and print action
-├── js/codeforces.js    # Live programming profiles and activity updates
-├── css/style.css       # Styles for the existing inner pages
-├── js/script.js        # Interactions for the existing inner pages
+│
+├── index.html
+├── resume.html
+├── about.html
+├── skills.html
+├── projects.html
+├── journey.html
+├── contact.html
+├── codeforces.html
+│
 ├── assets/
-│   ├── images/         # Project illustrations and the supplied CodeChef profile icon
-│   ├── icons/          # 3 icons (github, email, arrow)
-│   └── fonts/README.md # system-font approach note
-└── README.md           # this file
+│   ├── images/
+│   │   ├── vinay-avatar.svg
+│   │   └── project illustrations and other images
+│   │
+│   ├── icons/
+│   │   ├── github
+│   │   ├── email
+│   │   └── arrow
+│   │
+│   └── vinay-shambuling-bichchali-resume.txt
+│
+├── css/
+│   ├── adventure.css
+│   ├── resume.css
+│   └── style.css
+│
+├── js/
+│   ├── adventure.js
+│   ├── resume.js
+│   ├── codeforces.js
+│   └── script.js
+│
+├── README.md
+│
+└── assets/fonts/
+    └── README.md
 ```
 
-## Existing portfolio content
+### Main Implementation Files
 
-1. **Home adventure** — illustrated nameplate, character, four connected environments, progress controls, project milestones, and a link to the standalone résumé.
-2. **About** — narrative + three focus blocks (Learning / Building / Approach).
-3. **Skills** — constellation canvas + five categories (Programming / Frontend / AI-ML / Tools / Engineering), each chip honestly labeled by level (building / practicing / learning / exploring).
-4. **Projects** — five real builds with honest status:
-   - **AstraTrack** (built) — pure-TS FSOC optical tracking sim, Kalman filter, servo slew-rate, status machine, 8-phase stress test. No public repo yet.
-   - **Momentum AI** (built) — execution engine, "Execution Over Intention", vanilla JS + localStorage + PWA.
-   - **Suspension Dynamics** (built) — double-wishbone sim, Python/NumPy/SciPy/Plotly/PyVista/Streamlit, working dashboard.
-   - **OpenVerifiableLLM** (in development) — verification pipeline, production/trust gates pending.
-   - **AI PDF Chatbot (RAG study)** (study) — LangChain/LangGraph/Supabase template reference, not actively maintained.
-   - Plus experiments/concepts (Life Simulator early, Vrudhashrama Trust concept, Mini Google 1998 learning, Physics/Python mini).
-5. **Journey** — verified milestones (2026 enrollment, ongoing builds, practicing) + aspirations (marked as goals, not verified achievements).
-6. **Contact** — GitHub, email, X/Twitter, Instagram, YouTube, LinkedIn, Codeforces, and CodeChef links supplied by Vinay.
-7. **Programming** — live Codeforces and CodeChef profile/activity dashboard.
-8. **Resume** — full readable profile and downloadable text résumé.
-9. **Footer** — tagline + copyright.
+| File | Responsibility |
+|---|---|
+| `index.html` | Illustrated adventure homepage. |
+| `css/adventure.css` | Adventure visuals, shared navigation, responsive layout, and reduced-motion styling. |
+| `js/adventure.js` | Portfolio configuration, SVG camera, keyboard and touch controls. |
+| `resume.html` | Standalone résumé. |
+| `css/resume.css` | Résumé layout, responsive styling, dark theme, and print stylesheet. |
+| `js/resume.js` | Résumé section tracking, reveal animations, and print actions. |
+| `js/codeforces.js` | Codeforces and CodeChef profile and activity updates. |
+| `css/style.css` | Styling for the existing inner pages. |
+| `js/script.js` | Interactions for the existing inner pages. |
 
-## Honest constraints honored
+## Design and Accessibility
 
-- No invented achievements, qualifications, experience, statistics, or skills.
-- Completed vs. ongoing vs. ideas clearly distinguished (status labels on every project/experiment).
-- No exaggeration of technical abilities — labeled as student/aspiring AI engineer.
-- No unsupported achievements, qualifications, project results, or experience claims.
-- Project repository links that are not public are clearly identified as unavailable.
-- Presented as an ambitious student, not an experienced professional.
+### Visual Design
 
-## Running it
+- Original illustrated SVG environments.
+- Consistent color palette and visual identity.
+- Reusable character artwork.
+- Responsive navigation and layouts.
+- Lightweight animations and transitions.
 
-Open `index.html` directly in a browser, or serve locally:
+### Accessibility
 
-```
+- Semantic HTML structure.
+- Keyboard navigation support.
+- Reduced-motion preferences.
+- Readable standalone résumé.
+- Responsive layouts.
+- Accessible alternatives to animation-dependent content.
+
+When reduced motion is enabled, walking, swimming, jumping, and smooth-scroll effects are disabled while the content and navigation remain available.
+
+## Honest Representation
+
+This portfolio is intended to represent my actual learning and engineering progress.
+
+The following principles are maintained:
+
+- No invented achievements or qualifications.
+- No fabricated employment experience.
+- No exaggerated technical proficiency.
+- Completed projects are distinguished from ongoing projects and concepts.
+- Project statuses are clearly identified.
+- Unavailable public repositories are not presented as working links.
+- Aspirations are distinguished from verified accomplishments.
+
+The portfolio presents me as a student and aspiring AI Engineer who learns through experimentation, simulation, and practical project development.
+
+## Running Locally
+
+This is a static website and does not require a build process.
+
+### Option 1: Open Directly
+
+Open `index.html` in your browser.
+
+### Option 2: Run a Local Python Server
+
+Open a terminal inside the project directory:
+
+```bash
 cd portfolio
-python -m http.server 8000
-# → http://localhost:8000
+python3 -m http.server 8000
 ```
 
-No build step or external runtime dependencies.
+Then open:
+
+```text
+http://localhost:8000
+```
+
+The website will be available locally.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- SVG
+- Vanilla JavaScript
+- Canvas
+- Python (local development server)
+- Codeforces API
+- Public third-party CodeChef API
+
+No frontend framework, package installation, or build pipeline is required.
+
+## Future Improvements
+
+Potential areas for further development:
+
+- More detailed character animation.
+- Additional illustrated environments.
+- Enhanced project demonstrations.
+- Further accessibility refinements.
+- Additional interactive engineering visualizations.
+- Improved programming activity visualizations.
+
+## Connect With Me
+
+I'm open to collaboration, technical discussions, learning opportunities, and project ideas involving AI, RAG systems, programming, simulations, and engineering.
+
+- **GitHub:** [vinay34744](https://github.com/vinay34744)
+- **Email:** vinaybichali997@gmail.com
+- **X / Twitter:** Available through the portfolio Contact page.
+- **Instagram:** Available through the portfolio Contact page.
+- **YouTube:** Available through the portfolio Contact page.
+- **LinkedIn:** Available through the portfolio Contact page.
+- **Codeforces:** Available through the portfolio Programming page.
+- **CodeChef:** Available through the portfolio Programming page.
+
+---
+
+**Built with curiosity, experimentation, and a focus on execution.**
+
+© 2026 Vinay Shambuling Bichchali. All rights reserved.
