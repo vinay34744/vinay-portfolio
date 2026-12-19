@@ -922,6 +922,13 @@
       if (event.key === "Escape") {
         toggle.setAttribute("aria-expanded", "false");
         links.classList.remove("open");
+        toggle.focus();
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (!toggle.contains(event.target) && !links.contains(event.target)) {
+        toggle.setAttribute("aria-expanded", "false");
+        links.classList.remove("open");
       }
     });
   }

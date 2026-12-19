@@ -457,6 +457,13 @@
       if (event.key === "Escape") {
         navToggle.setAttribute("aria-expanded", "false");
         navLinks.classList.remove("open");
+        navToggle.focus();
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (!navToggle.contains(event.target) && !navLinks.contains(event.target)) {
+        navToggle.setAttribute("aria-expanded", "false");
+        navLinks.classList.remove("open");
       }
     });
 

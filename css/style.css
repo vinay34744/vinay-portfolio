@@ -34,7 +34,11 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
+  max-width: 100%;
+  overflow-x: hidden;
 }
+
+html { max-width: 100%; overflow-x: clip; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-soft); }
@@ -115,6 +119,7 @@ img { max-width: 100%; display: block; }
 
 .nav-links {
   display: flex;
+  flex-wrap: nowrap;
   gap: 1.4rem;
   list-style: none;
 }
@@ -628,15 +633,19 @@ section[id] { scroll-margin-top: 76px; }
   .hero-visual { height: 300px; min-height: 300px; }
   .hero-copy { max-width: 100%; }
 
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; width: 44px; min-height: 44px; }
   .nav-links {
     display: none;
     flex-direction: column;
     gap: 0.8rem;
     position: absolute;
-    top: 100%;
-    left: 0;
+    top: calc(100% + 0.45rem);
+    left: auto;
     right: 0;
+    z-index: 120;
+    width: min(280px, calc(100vw - 2rem));
+    max-height: calc(100vh - 6rem);
+    overflow-y: auto;
     background: var(--bg-glass);
     border: 1px solid var(--border);
     padding: 1rem;
@@ -683,6 +692,7 @@ section[id] { scroll-margin-top: 76px; }
 .inner-page {
   position: relative;
   isolation: isolate;
+  overflow: hidden;
 }
 
 .inner-page::before,
@@ -706,7 +716,8 @@ section[id] { scroll-margin-top: 76px; }
 }
 
 .inner-page::after {
-  inset: 205px -2% auto;
+  inset: 205px 0 auto;
+  width: 100%;
   height: 180px;
   background: linear-gradient(180deg, #b5ec9a 0 66%, #93613f 66% 82%, #70452f 82%);
   clip-path: polygon(0 60%, 10% 35%, 23% 48%, 39% 17%, 53% 44%, 70% 22%, 84% 43%, 100% 20%, 100% 100%, 0 100%);
@@ -1000,6 +1011,11 @@ section[id] { scroll-margin-top: 76px; }
 @media (max-width: 768px) {
   .section-head { margin: 1rem 1rem 1.6rem; }
   .project-visual { border-right: 0; border-bottom: 2px solid rgba(112, 75, 66, 0.18); }
+  body:not(.adventure-page):not(.codeforces-page) .nav-links {
+    left: auto !important;
+    right: 0 !important;
+    width: min(280px, calc(100vw - 2rem)) !important;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1007,7 +1023,11 @@ section[id] { scroll-margin-top: 76px; }
   .section-title { font-size: clamp(1.75rem, 8vw, 2.4rem); }
   .section-head::after { right: -3rem; opacity: 0.14; }
   .inner-page::before { height: 330px; }
-  .inner-page::after { inset-block-start: 205px; height: 145px; }
+  .inner-page::after {
+    inset: 205px 0 auto;
+    width: 100%;
+    height: 145px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
