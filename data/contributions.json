@@ -1,0 +1,33 @@
+{
+  "username": "vinay34744",
+  "profileUrl": "https://github.com/vinay34744",
+  "verifiedAt": "2026-12-21T15:08:00Z",
+  "source": "GitHub Public REST API; PR description and changed files manually reviewed",
+  "notes": "Curated allowlist of merged pull requests with verified technical impact. Trivial, profile-only, documentation-only, and insufficiently evidenced changes are excluded.",
+  "contributions": [
+    {
+      "id": "entireio/entire-graph#438",
+      "org": "entireio",
+      "orgDisplayName": "Entire",
+      "ownerType": "Organization",
+      "orgUrl": "https://github.com/entireio",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33188652?v=4",
+      "repo": "entire-graph",
+      "fullRepo": "entireio/entire-graph",
+      "repoUrl": "https://github.com/entireio/entire-graph",
+      "number": 438,
+      "title": "fix(ci): harden plan_shards.py input validation",
+      "url": "https://github.com/entireio/entire-graph/pull/438",
+      "merged": true,
+      "mergedAt": "2026-12-20T14:26:44Z",
+      "summary": "Hardened Windows CI shard-planner validation against unsafe relative paths, traversal, Windows drive prefixes, whitespace, and invalid boolean-as-integer values. Added regression tests for the rejected inputs.",
+      "category": "bug-fix",
+      "tags": ["Python", "Windows CI", "Input validation", "Regression tests"],
+      "repoLanguage": "C",
+      "changedLanguages": ["Python"],
+      "additions": 93,
+      "deletions": 14,
+      "changedFiles": 2
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+/* =========================================================================
+   Open Source Contributions Page
+   Consistent with the illustrated warm-paper portfolio design system.
+   ========================================================================= */
+
+.opensource-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+.opensource-section .section-head.opensource-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 0.42fr);
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1.4rem 0 1.5rem;
+  padding: 1.6rem clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.opensource-heading::after { display: none; }
+
+.opensource-heading-copy {
+  min-width: 0;
+}
+
+.opensource-heading .kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: fit-content;
+  margin-bottom: 0.65rem;
+  color: #1e6f73;
+  font-size: 0.72rem;
+  font-weight: 850;
+}
+
+.opensource-heading .section-title {
+  margin: 0 0 0.45rem;
+  color: #20394c;
+  font-size: clamp(1.95rem, 4.2vw, 3rem);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.opensource-subtitle {
+  margin: 0 0 0.7rem;
+  color: #b65335;
+  font-size: clamp(1.02rem, 1.8vw, 1.18rem);
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.opensource-intro {
+  max-width: 62ch;
+  margin: 0;
+  color: #536a73;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+.opensource-heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.2rem;
+}
+
+.opensource-github-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.62rem 1.15rem;
+  border: 2px solid #20394c;
+  border-radius: 999px;
+  background: #20394c;
+  color: #fffdf6;
+  font-size: 0.9rem;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 3px 4px 0 #d9b786;
+  transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.opensource-github-btn:hover {
+  transform: translateY(-2px);
+  background: #1e6f73;
+  border-color: #1e6f73;
+  color: #fffdf6;
+  box-shadow: 4px 5px 0 #c9a775;
+}
+
+.opensource-github-btn svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.opensource-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 44px;
+  padding: 0.58rem 0.98rem;
+  border: 2px solid rgba(112, 75, 66, 0.35);
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #20394c;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 750;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.opensource-refresh-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: #1e6f73;
+  color: #1e6f73;
+  background: #edf8f7;
+}
+
+.opensource-refresh-btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.opensource-refresh-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+.opensource-heading-art {
+  width: 100%;
+  max-width: 270px;
+  height: auto;
+  justify-self: end;
+  border: 2px solid rgba(112, 75, 66, 0.2);
+  border-radius: 18px;
+  background: #e9f7fa;
+}
+
+/* ---------- Data status bar ---------- */
+.opensource-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1.25rem;
+  padding: 0.7rem 1rem;
+  border: 1.5px solid rgba(112, 75, 66, 0.22);
+  border-radius: 14px;
+  background: rgba(255, 253, 246, 0.9);
+  font-size: 0.84rem;
+  color: #536a73;
+}
+
+.opensource-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.opensource-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #806c5a;
+  flex: 0 0 auto;
+}
+
+.opensource-status[data-state="loading"] .opensource-status-dot {
+  background: #d9822b;
+}
+
+.opensource-status[data-state="live"] .opensource-status-dot {
+  background: #28643e;
+}
+
+.opensource-status[data-state="snapshot"] .opensource-status-dot {
+  background: #1e6f73;
+}
+
+.opensource-status[data-state="error"] {
+  color: #9c3d36;
+}
+
+.opensource-status[data-state="error"] .opensource-status-dot {
+  background: #9c3d36;
+}
+
+.opensource-updated {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: #806c5a;
+}
+
+/* ---------- Statistics ---------- */
+.oss-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 1.6rem;
+}
+
+.oss-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.25rem 1.35rem;
+  border: 2.5px solid #704b42;
+  border-radius: 18px;
+  background: #fffdf6;
+  box-shadow: 5px 5px 0 #d9b786;
+  transition: transform 180ms ease;
+}
+
+.oss-stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.oss-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.oss-stat-label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: #536a73;
+  letter-spacing: 0.01em;
+}
+
+.oss-stat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #fff1d2;
+  color: #704b42;
+  flex: 0 0 auto;
+}
+
+.oss-stat-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.oss-stat-card[data-stat="prs"] .oss-stat-icon {
+  background: #d7edce;
+  color: #28643e;
+}
+
+.oss-stat-card[data-stat="orgs"] .oss-stat-icon {
+  background: #e1f3f1;
+  color: #1e6f73;
+}
+
+.oss-stat-card[data-stat="repos"] .oss-stat-icon {
+  background: #fbe6dc;
+  color: #b65335;
+}
+
+.oss-stat-value {
+  margin: 0.15rem 0 0;
+  font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  color: #20394c;
+  letter-spacing: -0.03em;
+}
+
+.oss-stat-note {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #806c5a;
+  line-height: 1.35;
+}
+
+/* ---------- Filters & search toolbar ---------- */
+.oss-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.9rem 1rem;
+  margin: 0 0 1.4rem;
+  padding: 0.95rem 1.1rem;
+  border: 2px solid rgba(112, 75, 66, 0.24);
+  border-radius: 18px;
+  background: rgba(255, 253, 246, 0.92);
+}
+
+.oss-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.oss-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  min-height: 36px;
+  padding: 0.38rem 0.85rem;
+  border: 1.5px solid rgba(112, 75, 66, 0.28);
+  border-radius: 999px;
+  background: #fff8e6;
+  color: #20394c;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 140ms ease;
+}
+
+.oss-filter-btn:hover {
+  border-color: #1e6f73;
+  color: #1e6f73;
+  background: #edf8f7;
+}
+
+.oss-filter-btn.is-active,
+.oss-filter-btn[aria-pressed="true"] {
+  border-color: #20394c;
+  background: #20394c;
+  color: #fffdf6;
+}
+
+.oss-filter-count {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.oss-search-wrap {
+  position: relative;
+  flex: 1 1 240px;
+  max-width: 340px;
+  min-width: 200px;
+}
+
+.oss-search-icon {
+  position: absolute;
+  left: 0.82rem;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  color: #806c5a;
+  pointer-events: none;
+}
+
+.oss-search-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 0.48rem 2.2rem 0.48rem 2.35rem;
+  border: 1.5px solid rgba(112, 75, 66, 0.32);
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #20394c;
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.oss-search-input::placeholder {
+  color: #806c5a;
+}
+
+.oss-search-input:focus {
+  outline: none;
+  border-color: #1e6f73;
+  box-shadow: 0 0 0 3px rgba(30, 111, 115, 0.16);
+}
+
+.oss-search-clear {
+  position: absolute;
+  right: 0.45rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #806c5a;
+  cursor: pointer;
+}
+
+.oss-search-clear:hover {
+  background: #ffedc5;
+  color: #20394c;
+}
+
+.oss-search-clear[hidden] {
+  display: none;
+}
+
+.oss-results-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  color: #536a73;
+  font-size: 0.84rem;
+  font-weight: 650;
+}
+
+/* ---------- Pull request cards ---------- */
+.oss-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr));
+  gap: 1.25rem;
+}
+
+.oss-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-width: 0;
+  padding: 1.4rem;
+  border: 2.5px solid #704b42;
+  border-radius: 20px;
+  background: #fffdf6;
+  box-shadow: 6px 6px 0 #d9b786;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.oss-card:hover {
+  transform: translateY(-3px);
+  border-color: #1e6f73;
+  box-shadow: 7px 9px 0 #c9d9c8;
+}
+
+.oss-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.oss-org {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.oss-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  border: 1.5px solid rgba(112, 75, 66, 0.24);
+  background: #fff8e6;
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+
+.oss-avatar-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  border: 1.5px solid rgba(112, 75, 66, 0.24);
+  background: #ffedc5;
+  color: #704b42;
+  font-size: 0.95rem;
+  font-weight: 900;
+  flex: 0 0 auto;
+}
+
+.oss-org-text {
+  min-width: 0;
+}
+
+.oss-org-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.oss-org-name {
+  font-size: 0.78rem;
+  font-weight: 850;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #806c5a;
+}
+
+.oss-owner-kind {
+  padding: 0.08rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid rgba(112, 75, 66, 0.2);
+  background: #fff8e6;
+  color: #704b42;
+  font-size: 0.64rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+
+.oss-repo-link {
+  display: inline-block;
+  margin-top: 0.08rem;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #1e6f73;
+  overflow-wrap: anywhere;
+}
+
+.oss-repo-link:hover {
+  color: #b65335;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.oss-merged-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.28rem 0.62rem;
+  border: 1px solid #9ccaa0;
+  border-radius: 999px;
+  background: #d7edce;
+  color: #215735;
+  font-family: var(--mono);
+  font-size: 0.69rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.oss-merged-badge svg {
+  width: 13px;
+  height: 13px;
+}
+
+.oss-pr-title-row {
+  min-width: 0;
+}
+
+.oss-pr-title {
+  margin: 0;
+  font-size: 1.18rem;
+  font-weight: 850;
+  line-height: 1.3;
+  color: #20394c;
+  overflow-wrap: anywhere;
+}
+
+.oss-pr-title a {
+  color: inherit;
+}
+
+.oss-pr-title a:hover {
+  color: #1e6f73;
+}
+
+.oss-pr-number {
+  margin-left: 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #806c5a;
+}
+
+.oss-pr-desc {
+  margin: 0;
+  color: #536a73;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  flex: 1 1 auto;
+}
+
+.oss-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.oss-tag {
+  padding: 0.22rem 0.62rem;
+  border: 1px solid rgba(112, 75, 66, 0.2);
+  border-radius: 999px;
+  background: #fff8e6;
+  color: #20394c;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.oss-card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed rgba(112, 75, 66, 0.25);
+}
+
+.oss-meta-dates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  font-size: 0.79rem;
+  color: #536a73;
+}
+
+.oss-meta-dates strong {
+  color: #20394c;
+  font-weight: 750;
+}
+
+.oss-diff-stats {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: #806c5a;
+}
+
+.oss-diff-add {
+  color: #28643e;
+  font-weight: 700;
+}
+
+.oss-diff-del {
+  color: #a63d32;
+  font-weight: 700;
+}
+
+.oss-pr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 38px;
+  padding: 0.45rem 0.9rem;
+  border: 1.5px solid #1e6f73;
+  border-radius: 999px;
+  background: #edf8f7;
+  color: #16595d;
+  font-size: 0.82rem;
+  font-weight: 800;
+  white-space: nowrap;
+  transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease, transform 140ms ease;
+}
+
+.oss-pr-link:hover {
+  transform: translateY(-1px);
+  background: #1e6f73;
+  border-color: #1e6f73;
+  color: #fffdf6;
+}
+
+.oss-pr-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ---------- Empty / loading states ---------- */
+.oss-empty {
+  padding: 2.2rem 1.5rem;
+  border: 2px dashed rgba(112, 75, 66, 0.35);
+  border-radius: 18px;
+  background: rgba(255, 253, 246, 0.85);
+  text-align: center;
+  color: #536a73;
+}
+
+.oss-empty h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+  color: #20394c;
+}
+
+.oss-empty p {
+  max-width: 52ch;
+  margin: 0 auto 1rem;
+  font-size: 0.92rem;
+}
+
+.oss-skeleton-card {
+  height: 220px;
+  border: 2px solid rgba(112, 75, 66, 0.16);
+  border-radius: 20px;
+  background: linear-gradient(90deg, #fffdf6 25%, #f7eed6 50%, #fffdf6 75%);
+  background-size: 200% 100%;
+  animation: ossShimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes ossShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ---------- Footer profile CTA ---------- */
+.oss-cta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-top: 2.4rem;
+  padding: 1.4rem 1.6rem;
+  border: 2.5px solid #704b42;
+  border-radius: 20px;
+  background: #fffdf6;
+  box-shadow: 5px 5px 0 #d9b786;
+}
+
+.oss-cta-strip h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.2rem;
+  color: #20394c;
+}
+
+.oss-cta-strip p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #536a73;
+}
+
+.oss-attribution {
+  margin: 1.1rem 0 0;
+  font-size: 0.78rem;
+  color: #806c5a;
+  line-height: 1.5;
+}
+
+/* ---------- Dark theme ---------- */
+html[data-theme="dark"] .opensource-heading-art {
+  border-color: #526e74;
+  background: #1a3441;
+}
+
+html[data-theme="dark"] .opensource-subtitle {
+  color: #f1a071;
+}
+
+html[data-theme="dark"] .opensource-intro,
+html[data-theme="dark"] .opensource-status-bar,
+html[data-theme="dark"] .oss-stat-label,
+html[data-theme="dark"] .oss-results-meta,
+html[data-theme="dark"] .oss-pr-desc,
+html[data-theme="dark"] .oss-meta-dates,
+html[data-theme="dark"] .oss-cta-strip p,
+html[data-theme="dark"] .oss-empty {
+  color: #c5d2ce;
+}
+
+html[data-theme="dark"] .opensource-updated,
+html[data-theme="dark"] .oss-stat-note,
+html[data-theme="dark"] .oss-org-name,
+html[data-theme="dark"] .oss-pr-number,
+html[data-theme="dark"] .oss-diff-stats,
+html[data-theme="dark"] .oss-attribution {
+  color: #d7bc91;
+}
+
+html[data-theme="dark"] .opensource-github-btn {
+  border-color: #8cddd0;
+  background: #8cddd0;
+  color: #102a36;
+  box-shadow: 3px 4px 0 rgba(7, 18, 23, 0.45);
+}
+
+html[data-theme="dark"] .opensource-github-btn:hover {
+  border-color: #f1a071;
+  background: #f1a071;
+  color: #142a36;
+  box-shadow: 4px 5px 0 rgba(7, 18, 23, 0.5);
+}
+
+html[data-theme="dark"] .opensource-refresh-btn {
+  border-color: #657b78;
+  background: #243f4b;
+  color: #f4f0e2;
+}
+
+html[data-theme="dark"] .opensource-refresh-btn:hover:not(:disabled) {
+  border-color: #8cddd0;
+  background: #2f555b;
+  color: #bceee4;
+}
+
+html[data-theme="dark"] .opensource-status-bar,
+html[data-theme="dark"] .oss-controls,
+html[data-theme="dark"] .oss-stat-card,
+html[data-theme="dark"] .oss-card,
+html[data-theme="dark"] .oss-cta-strip,
+html[data-theme="dark"] .oss-empty {
+  border-color: #657b78;
+  background: #203a47;
+  box-shadow: 4px 5px 0 rgba(7, 18, 23, 0.34);
+}
+
+html[data-theme="dark"] .oss-card:hover {
+  border-color: #8cddd0;
+  box-shadow: 5px 7px 0 rgba(7, 18, 23, 0.46);
+}
+
+html[data-theme="dark"] .opensource-status[data-state="live"] .opensource-status-dot {
+  background: #8fd69f;
+}
+
+html[data-theme="dark"] .opensource-status[data-state="snapshot"] .opensource-status-dot {
+  background: #8cddd0;
+}
+
+html[data-theme="dark"] .opensource-status[data-state="error"] {
+  color: #ff9a8b;
+}
+
+html[data-theme="dark"] .opensource-status[data-state="error"] .opensource-status-dot {
+  background: #ff9a8b;
+}
+
+html[data-theme="dark"] .oss-stat-value,
+html[data-theme="dark"] .oss-pr-title,
+html[data-theme="dark"] .oss-meta-dates strong,
+html[data-theme="dark"] .oss-cta-strip h2,
+html[data-theme="dark"] .oss-empty h2 {
+  color: #f4f0e2;
+}
+
+html[data-theme="dark"] .oss-stat-card[data-stat="prs"] .oss-stat-icon {
+  background: #294d3b;
+  color: #c0ebbb;
+}
+
+html[data-theme="dark"] .oss-stat-card[data-stat="orgs"] .oss-stat-icon {
+  background: #214a4f;
+  color: #8cddd0;
+}
+
+html[data-theme="dark"] .oss-stat-card[data-stat="repos"] .oss-stat-icon {
+  background: #4e3730;
+  color: #f1a071;
+}
+
+html[data-theme="dark"] .oss-filter-btn {
+  border-color: #526e74;
+  background: #243f4b;
+  color: #e6eee4;
+}
+
+html[data-theme="dark"] .oss-filter-btn:hover {
+  border-color: #8cddd0;
+  background: #2d5157;
+  color: #bceee4;
+}
+
+html[data-theme="dark"] .oss-filter-btn.is-active,
+html[data-theme="dark"] .oss-filter-btn[aria-pressed="true"] {
+  border-color: #8cddd0;
+  background: #8cddd0;
+  color: #102a36;
+}
+
+html[data-theme="dark"] .oss-search-input {
+  border-color: #526e74;
+  background: #1a3441;
+  color: #f4f0e2;
+}
+
+html[data-theme="dark"] .oss-search-input::placeholder {
+  color: #9bb1b0;
+}
+
+html[data-theme="dark"] .oss-search-input:focus {
+  border-color: #8cddd0;
+  box-shadow: 0 0 0 3px rgba(140, 221, 208, 0.2);
+}
+
+html[data-theme="dark"] .oss-search-clear {
+  color: #c5d2ce;
+}
+
+html[data-theme="dark"] .oss-search-clear:hover {
+  background: #314b55;
+  color: #f4f0e2;
+}
+
+html[data-theme="dark"] .oss-avatar,
+html[data-theme="dark"] .oss-avatar-fallback {
+  border-color: #526e74;
+  background: #2b4850;
+  color: #f4f0e2;
+}
+
+html[data-theme="dark"] .oss-owner-kind,
+html[data-theme="dark"] .oss-tag {
+  border-color: #526e74;
+  background: #2b4850;
+  color: #e6eee4;
+}
+
+html[data-theme="dark"] .oss-repo-link {
+  color: #8cddd0;
+}
+
+html[data-theme="dark"] .oss-repo-link:hover {
+  color: #f1a071;
+}
+
+html[data-theme="dark"] .oss-merged-badge {
+  border-color: #4f8c67;
+  background: #294d3b;
+  color: #c0ebbb;
+}
+
+html[data-theme="dark"] .oss-card-footer {
+  border-color: rgba(197, 210, 206, 0.25);
+}
+
+html[data-theme="dark"] .oss-diff-add {
+  color: #9cdda5;
+}
+
+html[data-theme="dark"] .oss-diff-del {
+  color: #ff9a8b;
+}
+
+html[data-theme="dark"] .oss-pr-link {
+  border-color: #8cddd0;
+  background: rgba(140, 221, 208, 0.12);
+  color: #8cddd0;
+}
+
+html[data-theme="dark"] .oss-pr-link:hover {
+  background: #8cddd0;
+  border-color: #8cddd0;
+  color: #102a36;
+}
+
+html[data-theme="dark"] .oss-skeleton-card {
+  border-color: #526e74;
+  background: linear-gradient(90deg, #203a47 25%, #2a4958 50%, #203a47 75%);
+  background-size: 200% 100%;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .opensource-section .section-head.opensource-heading {
+    grid-template-columns: 1fr;
+  }
+
+  .opensource-heading-art {
+    max-width: 240px;
+    justify-self: start;
+  }
+
+  .oss-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .oss-stat-card {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .opensource-section {
+    padding: 0 1rem 3rem;
+  }
+
+  .opensource-section .section-head.opensource-heading {
+    margin: 1rem 0 1.2rem;
+    padding: 1.25rem;
+  }
+
+  .oss-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .oss-controls {
+    padding: 0.85rem;
+  }
+
+  .oss-search-wrap {
+    flex: 1 1 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .oss-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .oss-card {
+    padding: 1.15rem;
+  }
+
+  .oss-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .oss-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .oss-pr-link {
+    justify-content: center;
+  }
+
+  .opensource-heading-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .opensource-github-btn,
+  .opensource-refresh-btn {
+    justify-content: center;
+  }
+
+  .oss-cta-strip {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .oss-cta-strip .opensource-github-btn {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .oss-stat-card:hover,
+  .oss-card:hover,
+  .opensource-github-btn:hover,
+  .opensource-refresh-btn:hover,
+  .oss-pr-link:hover {
+    transform: none;
+  }
+
+  .oss-skeleton-card {
+    animation: none;
+  }
+}

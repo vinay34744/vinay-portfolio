@@ -465,23 +465,72 @@ html[data-theme="dark"] .journey-progress {
   background: #31474b;
 }
 
-@media (min-width: 769px) and (max-width: 980px) {
+@media (min-width: 769px) {
+  .nav-brand,
+  .nav-links li a,
+  .theme-toggle {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1120px) {
   body:not(.adventure-page):not(.codeforces-page) .nav {
     gap: 0.5rem;
-    padding-inline: 0.75rem;
+    padding-inline: 0.85rem;
   }
 
-  body:not(.adventure-page):not(.codeforces-page) .nav-links { gap: 0.2rem; }
+  body:not(.adventure-page):not(.codeforces-page) .nav-links {
+    gap: 0.25rem;
+  }
 
   body:not(.adventure-page):not(.codeforces-page) .nav-links li a {
-    padding-inline: 0.35rem;
-    font-size: 0.75rem;
+    padding-inline: 0.42rem;
+    font-size: 0.78rem;
   }
 
   body:not(.adventure-page):not(.codeforces-page) .theme-toggle {
     gap: 0.3rem;
-    padding-inline: 0.5rem;
-    font-size: 0.7rem;
+    padding-inline: 0.55rem;
+    font-size: 0.72rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 980px) {
+  body:not(.adventure-page):not(.codeforces-page) .nav {
+    padding-inline: 0.65rem;
+  }
+
+  body:not(.adventure-page):not(.codeforces-page) .nav-brand {
+    font-size: 0.9rem;
+  }
+
+  body:not(.adventure-page):not(.codeforces-page) .nav-links { gap: 0.12rem; }
+
+  body:not(.adventure-page):not(.codeforces-page) .nav-links li a {
+    padding-inline: 0.3rem;
+    font-size: 0.72rem;
+  }
+
+  body:not(.adventure-page):not(.codeforces-page) .theme-toggle {
+    padding-inline: 0.45rem;
+    font-size: 0.68rem;
+  }
+
+  body.adventure-page .nav,
+  body.codeforces-page .nav {
+    gap: 0.45rem;
+    padding-inline: 0.85rem;
+  }
+
+  body.adventure-page .nav-links,
+  body.codeforces-page .nav-links {
+    gap: 0.25rem;
+  }
+
+  body.adventure-page .nav-links a,
+  body.codeforces-page .nav-links a {
+    padding-inline: 0.36rem;
+    font-size: 0.74rem;
   }
 }
 
