@@ -2,7 +2,7 @@
 
 An interactive, illustrated personal portfolio showcasing my journey in AI Engineering, software development, programming, and engineering simulations.
 
-Built using **HTML5, CSS3, SVG, and Vanilla JavaScript** with no framework or build-step dependencies.
+Built using **HTML, CSS, and  JavaScript** with no framework or build-step dependencies.
 
 The homepage features an illustrated side-scrolling adventure, while dedicated pages showcase my background, technical skills, projects, learning journey, programming activity, and contact information.
 
